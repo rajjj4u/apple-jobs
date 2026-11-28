@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-27T18:48:25+00:00",
+  "scraped_at": "2026-11-28T17:27:28+00:00",
   "total_listings": 1200,
   "tech_role_count": 680,
   "top_categories": [
@@ -44,7 +44,7 @@
       "top_skills": [
         {
           "skill": "SoC",
-          "count": 70
+          "count": 83
         },
         {
           "skill": "RF / Wireless",
@@ -130,7 +130,7 @@
       "top_skills": [
         {
           "skill": "Foundation Models / LLM Inference",
-          "count": 30
+          "count": 34
         },
         {
           "skill": "Computer Vision",
@@ -145,6 +145,10 @@
           "count": 10
         },
         {
+          "skill": "Combine",
+          "count": 10
+        },
+        {
           "skill": "AI & Data Platforms (AiDP)",
           "count": 9
         },
@@ -154,7 +158,7 @@
         },
         {
           "skill": "3D Graphics / Rendering",
-          "count": 6
+          "count": 7
         },
         {
           "skill": "Speech / Audio",
@@ -162,11 +166,7 @@
         },
         {
           "skill": "iOS / iPadOS",
-          "count": 5
-        },
-        {
-          "skill": "macOS",
-          "count": 5
+          "count": 6
         }
       ],
       "seniority_breakdown": {
@@ -219,23 +219,23 @@
       "top_skills": [
         {
           "skill": "iOS / iPadOS",
-          "count": 19
+          "count": 20
         },
         {
           "skill": "RF / Wireless",
-          "count": 17
+          "count": 19
         },
         {
           "skill": "Distributed Systems",
+          "count": 9
+        },
+        {
+          "skill": "macOS",
           "count": 8
         },
         {
           "skill": "SoC",
           "count": 8
-        },
-        {
-          "skill": "macOS",
-          "count": 7
         },
         {
           "skill": "iCloud",
