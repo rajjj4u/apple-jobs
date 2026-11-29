@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-28T17:27:28+00:00",
+  "scraped_at": "2026-11-29T17:32:40+00:00",
   "total_listings": 1200,
-  "tech_role_count": 680,
+  "tech_role_count": 681,
   "top_categories": [
     {
       "name": "Apple Silicon / Hardware Engineering",
@@ -91,8 +91,8 @@
     },
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 133,
-      "posting_count": 162,
+      "role_count": 134,
+      "posting_count": 163,
       "top_titles": [
         {
           "title": "CAD Automation and ML Engineer",
@@ -172,7 +172,7 @@
       "seniority_breakdown": {
         "Manager": 20,
         "Mid": 88,
-        "Senior": 43,
+        "Senior": 44,
         "Staff": 5,
         "Lead": 3,
         "Principal": 3
