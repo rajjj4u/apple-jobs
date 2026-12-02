@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-11-30T22:14:06+00:00",
+  "scraped_at": "2026-12-02T06:42:28+00:00",
   "total_listings": 1200,
-  "tech_role_count": 673,
+  "tech_role_count": 678,
   "top_categories": [
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 135,
-      "posting_count": 161,
+      "role_count": 140,
+      "posting_count": 169,
       "top_titles": [
         {
           "title": "CAD Automation and ML Engineer",
@@ -52,15 +52,23 @@
         },
         {
           "skill": "LLMs / Foundation Models",
-          "count": 16
+          "count": 21
         },
         {
           "skill": "visionOS",
-          "count": 10
+          "count": 12
         },
         {
           "skill": "Combine",
-          "count": 10
+          "count": 11
+        },
+        {
+          "skill": "iOS / iPadOS",
+          "count": 9
+        },
+        {
+          "skill": "macOS",
+          "count": 9
         },
         {
           "skill": "AI & Data Platforms (AiDP)",
@@ -73,20 +81,12 @@
         {
           "skill": "3D Graphics / Rendering",
           "count": 7
-        },
-        {
-          "skill": "Speech / Audio",
-          "count": 6
-        },
-        {
-          "skill": "iOS / iPadOS",
-          "count": 6
         }
       ],
       "seniority_breakdown": {
+        "Mid": 87,
+        "Senior": 50,
         "Manager": 20,
-        "Mid": 84,
-        "Senior": 45,
         "Staff": 6,
         "Lead": 3,
         "Principal": 3
@@ -94,24 +94,20 @@
     },
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 134,
-      "posting_count": 202,
+      "role_count": 135,
+      "posting_count": 193,
       "top_titles": [
-        {
-          "title": "SoC UPF Methodology Engineer",
-          "count": 9
-        },
         {
           "title": "GPU Performance Engineer, Platform Architecture",
           "count": 8
         },
         {
-          "title": "SoC Power Spec Engineer",
-          "count": 8
-        },
-        {
           "title": "Design Verification Engineer",
           "count": 7
+        },
+        {
+          "title": "CAD Engineer, Static Timing Analysis and Silicon Optimization",
+          "count": 6
         },
         {
           "title": "SoC Test Engineer",
@@ -128,40 +124,40 @@
         {
           "title": "Wireless Design Verification Engineer",
           "count": 5
+        },
+        {
+          "title": "Hardware Systems Design Electrical Engineer - iPhone",
+          "count": 4
         }
       ],
       "top_skills": [
         {
           "skill": "SoC",
-          "count": 80
+          "count": 67
         },
         {
           "skill": "RF / Wireless",
-          "count": 25
+          "count": 32
         },
         {
           "skill": "GPU Architecture",
-          "count": 15
+          "count": 19
         },
         {
           "skill": "RTL Design",
-          "count": 12
+          "count": 15
         },
         {
           "skill": "CPU Architecture",
-          "count": 6
+          "count": 10
+        },
+        {
+          "skill": "Go",
+          "count": 5
         },
         {
           "skill": "ASIC Design",
           "count": 5
-        },
-        {
-          "skill": "Go",
-          "count": 4
-        },
-        {
-          "skill": "3D Graphics / Rendering",
-          "count": 3
         },
         {
           "skill": "Speech / Audio",
@@ -169,20 +165,28 @@
         },
         {
           "skill": "Signal Integrity",
-          "count": 2
+          "count": 3
+        },
+        {
+          "skill": "3D Graphics / Rendering",
+          "count": 3
         }
       ],
       "seniority_breakdown": {
-        "Mid": 185,
-        "Manager": 11,
+        "Mid": 178,
+        "Manager": 9,
         "Senior": 6
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 113,
-      "posting_count": 140,
+      "role_count": 112,
+      "posting_count": 147,
       "top_titles": [
+        {
+          "title": "iOS Software Engineer - Video Applications",
+          "count": 7
+        },
         {
           "title": "Software Engineer - Frameworks - Video Applications",
           "count": 6
@@ -190,6 +194,14 @@
         {
           "title": "Performance Modeling Software Engineer, Platform Architecture",
           "count": 6
+        },
+        {
+          "title": "Software Engineer, Apple Ads",
+          "count": 4
+        },
+        {
+          "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+          "count": 4
         },
         {
           "title": "Embedded 5G/4G Cellular Physical Layer Data Path Signal Processing Firmware Engineer",
@@ -202,32 +214,20 @@
         {
           "title": "Graphics Software Engineer",
           "count": 3
-        },
-        {
-          "title": "Swift Software Engineer, Productivity Apps",
-          "count": 3
-        },
-        {
-          "title": "Senior Software Engineer, Apple Ads",
-          "count": 3
-        },
-        {
-          "title": "Software Engineer, Deployment Platform MultiDev",
-          "count": 3
         }
       ],
       "top_skills": [
         {
           "skill": "iOS / iPadOS",
-          "count": 21
+          "count": 23
         },
         {
           "skill": "RF / Wireless",
-          "count": 19
+          "count": 17
         },
         {
           "skill": "Distributed Systems",
-          "count": 10
+          "count": 13
         },
         {
           "skill": "macOS",
@@ -246,36 +246,40 @@
           "count": 6
         },
         {
-          "skill": "watchOS",
-          "count": 4
-        },
-        {
           "skill": "GPU Architecture",
           "count": 4
         },
         {
           "skill": "Swift",
           "count": 4
+        },
+        {
+          "skill": "Go",
+          "count": 4
         }
       ],
       "seniority_breakdown": {
-        "Senior": 32,
-        "Mid": 105,
+        "Mid": 111,
+        "Senior": 33,
         "Staff": 3
       }
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 58,
-      "posting_count": 71,
+      "role_count": 59,
+      "posting_count": 70,
       "top_titles": [
         {
-          "title": "Business Intelligence and Reporting Program Manager, Places",
+          "title": "Program Manager, Places PMO",
           "count": 4
         },
         {
           "title": "Senior Compliance Project Manager, Wallet, Payments, and Commerce",
           "count": 4
+        },
+        {
+          "title": "AppleCare Technologies BPR Project Manager, Service Supply Chain",
+          "count": 2
         },
         {
           "title": "Software & Tools Engineering Project Manager",
@@ -296,24 +300,20 @@
         {
           "title": "Cellular Modem RF Software Engineering Program Manager",
           "count": 2
-        },
-        {
-          "title": "Gen AI Portfolio Intake Program Manager",
-          "count": 2
         }
       ],
       "top_skills": [
         {
           "skill": "Go",
-          "count": 3
+          "count": 4
         },
         {
           "skill": "RF / Wireless",
           "count": 3
         },
         {
-          "skill": "Speech / Audio",
-          "count": 3
+          "skill": "iCloud",
+          "count": 2
         },
         {
           "skill": "visionOS",
@@ -325,15 +325,20 @@
         }
       ],
       "seniority_breakdown": {
-        "Manager": 58,
+        "Manager": 56,
+        "Staff": 1,
         "Senior": 13
       }
     },
     {
       "name": "Security / Cryptography",
-      "role_count": 21,
+      "role_count": 20,
       "posting_count": 23,
       "top_titles": [
+        {
+          "title": "Senior System Security Software Engineer, Platform Attestation",
+          "count": 2
+        },
         {
           "title": "Senior Security Engineer - Security Assurance Scaling",
           "count": 2
@@ -341,6 +346,14 @@
         {
           "title": "Senior Security Engineer",
           "count": 2
+        },
+        {
+          "title": "Security Software Engineering Manager - Platform and Frameworks",
+          "count": 1
+        },
+        {
+          "title": "Security Software Engineering Manager - Systems & Kernel",
+          "count": 1
         },
         {
           "title": "Global Security Specialist, Executive Protection",
@@ -353,31 +366,23 @@
         {
           "title": "Firmware Security Researcher, SEAR",
           "count": 1
-        },
-        {
-          "title": "Executive Assistant / Team Lead, Security Engineering & Architecture (SEAR)",
-          "count": 1
-        },
-        {
-          "title": "Software Development Engineer in Test, Security Server Application, Joint Mobile Engineering Team",
-          "count": 1
-        },
-        {
-          "title": "Security Software Engineering Manager - Systems & Kernel",
-          "count": 1
         }
       ],
       "top_skills": [
         {
           "skill": "iCloud",
           "count": 10
+        },
+        {
+          "skill": "Cryptography",
+          "count": 4
         }
       ],
       "seniority_breakdown": {
-        "Mid": 8,
-        "Senior": 7,
+        "Senior": 9,
+        "Manager": 3,
+        "Mid": 7,
         "Lead": 1,
-        "Manager": 4,
         "Principal": 1,
         "Staff": 2
       }
@@ -423,7 +428,16 @@
       "seniority": "Principal",
       "salary_band": "$200K \u2013 $400K+",
       "posting_count": 1,
-      "top_skills": [],
+      "top_skills": [
+        {
+          "skill": "SoC",
+          "count": 1
+        },
+        {
+          "skill": "Cryptography",
+          "count": 1
+        }
+      ],
       "sample_locations": [
         "Seattle"
       ]
@@ -449,11 +463,11 @@
       ]
     },
     {
-      "title": "Senior Software Engineer, Apple Ads",
+      "title": "Software Engineer, Apple Ads",
       "category": "Software Engineering (iOS/macOS/Services/Core OS)",
       "seniority": "Staff",
       "salary_band": "$200K \u2013 $380K",
-      "posting_count": 7,
+      "posting_count": 9,
       "top_skills": [],
       "sample_locations": [
         "Cupertino",
