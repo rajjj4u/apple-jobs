@@ -1,16 +1,24 @@
 {
-  "scraped_at": "2026-12-02T06:42:28+00:00",
+  "scraped_at": "2026-12-03T11:06:22+00:00",
   "total_listings": 1200,
   "tech_role_count": 678,
   "top_categories": [
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 140,
+      "role_count": 136,
       "posting_count": 169,
       "top_titles": [
         {
           "title": "CAD Automation and ML Engineer",
           "count": 6
+        },
+        {
+          "title": "ML Engineer - Creator Studio",
+          "count": 5
+        },
+        {
+          "title": "WW Consulting Engineer \u2013 AI/ML",
+          "count": 5
         },
         {
           "title": "AR/VR Software Engineer - Spatial System UI, Vision Products Software",
@@ -31,28 +39,20 @@
         {
           "title": "Product Design Engineer - Apple Vision Pro",
           "count": 3
-        },
-        {
-          "title": "Machine Learning Engineer - Health AIML",
-          "count": 3
-        },
-        {
-          "title": "Senior Staff/Principal Engineer, Foundation Model Compute Infra",
-          "count": 3
         }
       ],
       "top_skills": [
         {
           "skill": "Foundation Models / LLM Inference",
-          "count": 34
+          "count": 31
         },
         {
           "skill": "Computer Vision",
-          "count": 24
+          "count": 23
         },
         {
           "skill": "LLMs / Foundation Models",
-          "count": 21
+          "count": 17
         },
         {
           "skill": "visionOS",
@@ -63,39 +63,38 @@
           "count": 11
         },
         {
-          "skill": "iOS / iPadOS",
-          "count": 9
-        },
-        {
-          "skill": "macOS",
-          "count": 9
-        },
-        {
           "skill": "AI & Data Platforms (AiDP)",
           "count": 9
         },
         {
-          "skill": "Metal",
+          "skill": "3D Graphics / Rendering",
           "count": 8
         },
         {
-          "skill": "3D Graphics / Rendering",
-          "count": 7
+          "skill": "iOS / iPadOS",
+          "count": 8
+        },
+        {
+          "skill": "macOS",
+          "count": 8
+        },
+        {
+          "skill": "Metal",
+          "count": 8
         }
       ],
       "seniority_breakdown": {
-        "Mid": 87,
-        "Senior": 50,
-        "Manager": 20,
+        "Mid": 96,
+        "Senior": 46,
+        "Manager": 19,
         "Staff": 6,
-        "Lead": 3,
-        "Principal": 3
+        "Lead": 2
       }
     },
     {
       "name": "Apple Silicon / Hardware Engineering",
       "role_count": 135,
-      "posting_count": 193,
+      "posting_count": 194,
       "top_titles": [
         {
           "title": "GPU Performance Engineer, Platform Architecture",
@@ -122,8 +121,8 @@
           "count": 6
         },
         {
-          "title": "Wireless Design Verification Engineer",
-          "count": 5
+          "title": "Sensing & Imaging FPGA Engineer",
+          "count": 4
         },
         {
           "title": "Hardware Systems Design Electrical Engineer - iPhone",
@@ -137,11 +136,11 @@
         },
         {
           "skill": "RF / Wireless",
-          "count": 32
+          "count": 31
         },
         {
           "skill": "GPU Architecture",
-          "count": 19
+          "count": 18
         },
         {
           "skill": "RTL Design",
@@ -150,6 +149,10 @@
         {
           "skill": "CPU Architecture",
           "count": 10
+        },
+        {
+          "skill": "FPGA",
+          "count": 5
         },
         {
           "skill": "Go",
@@ -166,22 +169,18 @@
         {
           "skill": "Signal Integrity",
           "count": 3
-        },
-        {
-          "skill": "3D Graphics / Rendering",
-          "count": 3
         }
       ],
       "seniority_breakdown": {
-        "Mid": 178,
-        "Manager": 9,
+        "Mid": 180,
+        "Manager": 8,
         "Senior": 6
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 112,
-      "posting_count": 147,
+      "role_count": 106,
+      "posting_count": 145,
       "top_titles": [
         {
           "title": "iOS Software Engineer - Video Applications",
@@ -196,6 +195,10 @@
           "count": 6
         },
         {
+          "title": "Senior Backend Software Engineer, Platform Engineering",
+          "count": 5
+        },
+        {
           "title": "Software Engineer, Apple Ads",
           "count": 4
         },
@@ -208,10 +211,6 @@
           "count": 4
         },
         {
-          "title": "Systems Software Engineer, Platform Architecture",
-          "count": 3
-        },
-        {
           "title": "Graphics Software Engineer",
           "count": 3
         }
@@ -219,7 +218,7 @@
       "top_skills": [
         {
           "skill": "iOS / iPadOS",
-          "count": 23
+          "count": 21
         },
         {
           "skill": "RF / Wireless",
@@ -231,19 +230,19 @@
         },
         {
           "skill": "macOS",
-          "count": 9
+          "count": 8
         },
         {
           "skill": "SoC",
           "count": 8
         },
         {
-          "skill": "visionOS",
+          "skill": "iCloud",
           "count": 6
         },
         {
-          "skill": "iCloud",
-          "count": 6
+          "skill": "visionOS",
+          "count": 5
         },
         {
           "skill": "GPU Architecture",
@@ -259,16 +258,20 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 111,
-        "Senior": 33,
+        "Mid": 104,
+        "Senior": 38,
         "Staff": 3
       }
     },
     {
       "name": "Product / Program Management (Technical)",
       "role_count": 59,
-      "posting_count": 70,
+      "posting_count": 74,
       "top_titles": [
+        {
+          "title": "Merchandising Field Operations Program Manager",
+          "count": 4
+        },
         {
           "title": "Program Manager, Places PMO",
           "count": 4
@@ -276,6 +279,10 @@
         {
           "title": "Senior Compliance Project Manager, Wallet, Payments, and Commerce",
           "count": 4
+        },
+        {
+          "title": "Project Manager, AppleCare Technologies",
+          "count": 2
         },
         {
           "title": "AppleCare Technologies BPR Project Manager, Service Supply Chain",
@@ -292,14 +299,6 @@
         {
           "title": "Engineering Project Manager (Marcom Interactive), Retail & Marcom Engineering",
           "count": 2
-        },
-        {
-          "title": "Engineering Project Manager, Retail & Marcom Engineering",
-          "count": 2
-        },
-        {
-          "title": "Cellular Modem RF Software Engineering Program Manager",
-          "count": 2
         }
       ],
       "top_skills": [
@@ -310,6 +309,10 @@
         {
           "skill": "RF / Wireless",
           "count": 3
+        },
+        {
+          "skill": "Combine",
+          "count": 2
         },
         {
           "skill": "iCloud",
@@ -325,15 +328,15 @@
         }
       ],
       "seniority_breakdown": {
-        "Manager": 56,
-        "Staff": 1,
-        "Senior": 13
+        "Manager": 59,
+        "Senior": 14,
+        "Staff": 1
       }
     },
     {
       "name": "Security / Cryptography",
-      "role_count": 20,
-      "posting_count": 23,
+      "role_count": 19,
+      "posting_count": 22,
       "top_titles": [
         {
           "title": "Senior System Security Software Engineer, Platform Attestation",
@@ -346,6 +349,10 @@
         {
           "title": "Senior Security Engineer",
           "count": 2
+        },
+        {
+          "title": "Software Engineer, Applied Networking Security",
+          "count": 1
         },
         {
           "title": "Security Software Engineering Manager - Platform and Frameworks",
@@ -362,16 +369,12 @@
         {
           "title": "Senior Security Engineer - Strategic Risk",
           "count": 1
-        },
-        {
-          "title": "Firmware Security Researcher, SEAR",
-          "count": 1
         }
       ],
       "top_skills": [
         {
           "skill": "iCloud",
-          "count": 10
+          "count": 9
         },
         {
           "skill": "Cryptography",
@@ -379,38 +382,16 @@
         }
       ],
       "seniority_breakdown": {
-        "Senior": 9,
+        "Mid": 8,
+        "Senior": 8,
         "Manager": 3,
-        "Mid": 7,
         "Lead": 1,
         "Principal": 1,
-        "Staff": 2
+        "Staff": 1
       }
     }
   ],
   "highest_paid_roles": [
-    {
-      "title": "Senior Staff/Principal Engineer, Foundation Model Compute Infra",
-      "category": "ML / AI / Generative AI",
-      "seniority": "Principal",
-      "salary_band": "$200K \u2013 $400K+",
-      "posting_count": 3,
-      "top_skills": [
-        {
-          "skill": "LLMs / Foundation Models",
-          "count": 3
-        },
-        {
-          "skill": "Foundation Models / LLM Inference",
-          "count": 3
-        }
-      ],
-      "sample_locations": [
-        "Cupertino",
-        "Santa Clara",
-        "Seattle"
-      ]
-    },
     {
       "title": "Principal Platform Engineer, People Systems - G&A Solutions Engineering",
       "category": "Infrastructure / SRE / Platform",
@@ -472,6 +453,18 @@
       "sample_locations": [
         "Cupertino",
         "Austin"
+      ]
+    },
+    {
+      "title": "Staff Software Engineer, Retail & Marcom Engineering",
+      "category": "Software Engineering (iOS/macOS/Services/Core OS)",
+      "seniority": "Staff",
+      "salary_band": "$200K \u2013 $380K",
+      "posting_count": 4,
+      "top_skills": [],
+      "sample_locations": [
+        "Cupertino",
+        "Sunnyvale"
       ]
     }
   ]
