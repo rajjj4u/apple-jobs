@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-04T17:49:53+00:00",
+  "scraped_at": "2026-12-05T17:51:55+00:00",
   "total_listings": 1200,
-  "tech_role_count": 678,
+  "tech_role_count": 701,
   "top_categories": [
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 140,
-      "posting_count": 198,
+      "role_count": 145,
+      "posting_count": 212,
       "top_titles": [
         {
           "title": "Design Verification Engineer",
@@ -21,6 +21,14 @@
           "count": 8
         },
         {
+          "title": "Graphics (GPU) Driver Development Engineer",
+          "count": 6
+        },
+        {
+          "title": "Cellular ASIC Design Engineer",
+          "count": 6
+        },
+        {
           "title": "FE RTL - CAD Engineer",
           "count": 6
         },
@@ -31,24 +39,16 @@
         {
           "title": "SoC Test Engineer",
           "count": 6
-        },
-        {
-          "title": "SoC Correlation Product Engineer",
-          "count": 6
-        },
-        {
-          "title": "SoC Characterization Product Engineer",
-          "count": 6
         }
       ],
       "top_skills": [
         {
           "skill": "SoC",
-          "count": 74
+          "count": 88
         },
         {
           "skill": "GPU Architecture",
-          "count": 25
+          "count": 33
         },
         {
           "skill": "RTL Design",
@@ -63,6 +63,10 @@
           "count": 19
         },
         {
+          "skill": "ASIC Design",
+          "count": 9
+        },
+        {
           "skill": "FPGA",
           "count": 5
         },
@@ -75,24 +79,20 @@
           "count": 3
         },
         {
-          "skill": "ASIC Design",
-          "count": 2
-        },
-        {
           "skill": "3D Graphics / Rendering",
           "count": 2
         }
       ],
       "seniority_breakdown": {
-        "Mid": 187,
+        "Mid": 201,
         "Manager": 8,
         "Senior": 3
       }
     },
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 129,
-      "posting_count": 163,
+      "role_count": 131,
+      "posting_count": 167,
       "top_titles": [
         {
           "title": "CAD Automation and ML Engineer",
@@ -123,22 +123,22 @@
           "count": 4
         },
         {
-          "title": "Machine Learning Engineer - Health AIML",
+          "title": "Senior ML Researcher: Multimodal LLM Post-Training",
           "count": 3
         }
       ],
       "top_skills": [
         {
           "skill": "Foundation Models / LLM Inference",
-          "count": 29
+          "count": 32
         },
         {
           "skill": "Computer Vision",
-          "count": 22
+          "count": 23
         },
         {
           "skill": "LLMs / Foundation Models",
-          "count": 16
+          "count": 19
         },
         {
           "skill": "visionOS",
@@ -146,10 +146,6 @@
         },
         {
           "skill": "iOS / iPadOS",
-          "count": 10
-        },
-        {
-          "skill": "macOS",
           "count": 10
         },
         {
@@ -161,27 +157,31 @@
           "count": 10
         },
         {
-          "skill": "3D Graphics / Rendering",
-          "count": 8
+          "skill": "AI & Data Platforms (AiDP)",
+          "count": 9
         },
         {
-          "skill": "Go",
-          "count": 7
+          "skill": "macOS",
+          "count": 9
+        },
+        {
+          "skill": "3D Graphics / Rendering",
+          "count": 9
         }
       ],
       "seniority_breakdown": {
-        "Mid": 92,
-        "Principal": 1,
-        "Senior": 45,
-        "Manager": 18,
+        "Mid": 89,
+        "Senior": 50,
+        "Manager": 20,
         "Staff": 6,
+        "Principal": 1,
         "Lead": 1
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 107,
-      "posting_count": 145,
+      "role_count": 106,
+      "posting_count": 148,
       "top_titles": [
         {
           "title": "iOS Software Engineer - Video Applications",
@@ -200,6 +200,10 @@
           "count": 5
         },
         {
+          "title": "Embedded 5G/4G Cellular Physical Layer Data Path Signal Processing Firmware Engineer",
+          "count": 4
+        },
+        {
           "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
           "count": 4
         },
@@ -210,56 +214,52 @@
         {
           "title": "Software Engineer, Apple Ads",
           "count": 4
-        },
-        {
-          "title": "Graphics Software Engineer",
-          "count": 3
         }
       ],
       "top_skills": [
         {
           "skill": "iOS / iPadOS",
-          "count": 21
+          "count": 20
+        },
+        {
+          "skill": "RF / Wireless",
+          "count": 13
         },
         {
           "skill": "Distributed Systems",
           "count": 12
         },
         {
-          "skill": "RF / Wireless",
-          "count": 11
-        },
-        {
           "skill": "SoC",
-          "count": 10
-        },
-        {
-          "skill": "macOS",
           "count": 8
         },
         {
-          "skill": "iCloud",
+          "skill": "macOS",
           "count": 7
         },
         {
-          "skill": "visionOS",
-          "count": 5
+          "skill": "iCloud",
+          "count": 6
+        },
+        {
+          "skill": "CloudKit",
+          "count": 4
         },
         {
           "skill": "Speech / Audio",
           "count": 4
         },
         {
-          "skill": "GPU Architecture",
+          "skill": "visionOS",
           "count": 4
         },
         {
-          "skill": "Swift",
+          "skill": "GPU Architecture",
           "count": 4
         }
       ],
       "seniority_breakdown": {
-        "Mid": 104,
+        "Mid": 107,
         "Senior": 37,
         "Manager": 1,
         "Staff": 3
@@ -267,8 +267,8 @@
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 56,
-      "posting_count": 72,
+      "role_count": 55,
+      "posting_count": 71,
       "top_titles": [
         {
           "title": "Merchandising Field Operations Program Manager",
@@ -291,15 +291,15 @@
           "count": 2
         },
         {
-          "title": "Software & Tools Engineering Project Manager",
-          "count": 2
-        },
-        {
           "title": "Product Manager, Sales Tooling - Apple Ads",
           "count": 2
         },
         {
           "title": "Engineering Project Manager (Marcom Interactive), Retail & Marcom Engineering",
+          "count": 2
+        },
+        {
+          "title": "Cellular Modem RF Software Engineering Program Manager",
           "count": 2
         }
       ],
@@ -330,71 +330,57 @@
         }
       ],
       "seniority_breakdown": {
-        "Manager": 57,
+        "Manager": 56,
         "Senior": 14,
         "Staff": 1
       }
     },
     {
-      "name": "Infrastructure / SRE / Platform",
+      "name": "QA / Test / SDET",
       "role_count": 22,
-      "posting_count": 25,
+      "posting_count": 27,
       "top_titles": [
         {
-          "title": "Embedded Software Infrastructure Engineer",
+          "title": "Product Quality Engineer",
+          "count": 3
+        },
+        {
+          "title": "RFIC Test Engineer",
+          "count": 3
+        },
+        {
+          "title": "Manufacturing Quality Engineer (MQE) - Mac Enclosures",
           "count": 2
         },
         {
-          "title": "Senior ML Infrastructure Engineer - VE Algorithms",
+          "title": "Quality Engineer - Health Software",
           "count": 2
         },
         {
-          "title": "Site Reliability Engineer \u2014 Info Apps",
+          "title": "Software Development Engineer in Test - Camera API",
           "count": 2
         },
         {
-          "title": "Senior Software Platform Engineer,  G&A Solutions Engineering (GSE)",
-          "count": 2
-        },
-        {
-          "title": "Senior Site Reliability Engineer \u2013 Cloud Platform & ML Infrastructure",
+          "title": "Software Quality Engineer - Instructional Products",
           "count": 1
         },
         {
-          "title": "DevOps Engineer, G&A Solutions Engineering (GSE)",
+          "title": "Wi-Fi Certification Quality Engineer, Wireless Technologies & Ecosystems",
           "count": 1
         },
         {
-          "title": "Senior Agent Platform Engineer - Apple Ads",
-          "count": 1
-        },
-        {
-          "title": "Build and Release Engineer - HSS",
+          "title": "Manager, Software Development Engineer in Test",
           "count": 1
         }
       ],
       "top_skills": [
         {
-          "skill": "ML Infrastructure",
-          "count": 4
-        },
-        {
-          "skill": "Go",
-          "count": 3
-        },
-        {
-          "skill": "SoC",
-          "count": 2
-        },
-        {
-          "skill": "Distributed Systems",
-          "count": 2
+          "skill": "RF / Wireless",
+          "count": 6
         }
       ],
       "seniority_breakdown": {
-        "Senior": 10,
-        "Mid": 12,
-        "Principal": 2,
+        "Mid": 26,
         "Manager": 1
       }
     }
