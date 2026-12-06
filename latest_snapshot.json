@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-05T17:51:55+00:00",
+  "scraped_at": "2026-12-06T17:45:00+00:00",
   "total_listings": 1200,
-  "tech_role_count": 701,
+  "tech_role_count": 705,
   "top_categories": [
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 145,
-      "posting_count": 212,
+      "role_count": 146,
+      "posting_count": 213,
       "top_titles": [
         {
           "title": "Design Verification Engineer",
@@ -84,15 +84,15 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 201,
+        "Mid": 202,
         "Manager": 8,
         "Senior": 3
       }
     },
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 131,
-      "posting_count": 167,
+      "role_count": 132,
+      "posting_count": 168,
       "top_titles": [
         {
           "title": "CAD Automation and ML Engineer",
@@ -171,7 +171,7 @@
       ],
       "seniority_breakdown": {
         "Mid": 89,
-        "Senior": 50,
+        "Senior": 51,
         "Manager": 20,
         "Staff": 6,
         "Principal": 1,
@@ -246,15 +246,15 @@
           "count": 4
         },
         {
-          "skill": "Speech / Audio",
-          "count": 4
-        },
-        {
           "skill": "visionOS",
           "count": 4
         },
         {
           "skill": "GPU Architecture",
+          "count": 4
+        },
+        {
+          "skill": "Swift",
           "count": 4
         }
       ],
@@ -267,8 +267,8 @@
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 55,
-      "posting_count": 71,
+      "role_count": 57,
+      "posting_count": 73,
       "top_titles": [
         {
           "title": "Merchandising Field Operations Program Manager",
@@ -291,15 +291,15 @@
           "count": 2
         },
         {
+          "title": "Software & Tools Engineering Project Manager",
+          "count": 2
+        },
+        {
           "title": "Product Manager, Sales Tooling - Apple Ads",
           "count": 2
         },
         {
           "title": "Engineering Project Manager (Marcom Interactive), Retail & Marcom Engineering",
-          "count": 2
-        },
-        {
-          "title": "Cellular Modem RF Software Engineering Program Manager",
           "count": 2
         }
       ],
@@ -330,7 +330,7 @@
         }
       ],
       "seniority_breakdown": {
-        "Manager": 56,
+        "Manager": 58,
         "Senior": 14,
         "Staff": 1
       }
@@ -392,12 +392,7 @@
       "seniority": "Principal",
       "salary_band": "$200K \u2013 $400K+",
       "posting_count": 1,
-      "top_skills": [
-        {
-          "skill": "Search & Knowledge Platforms",
-          "count": 1
-        }
-      ],
+      "top_skills": [],
       "sample_locations": [
         "Cupertino"
       ]
