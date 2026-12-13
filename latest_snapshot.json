@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-12T02:19:58+00:00",
-  "total_listings": 1180,
-  "tech_role_count": 689,
+  "scraped_at": "2026-12-13T01:01:50+00:00",
+  "total_listings": 1200,
+  "tech_role_count": 707,
   "top_categories": [
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 135,
-      "posting_count": 202,
+      "role_count": 138,
+      "posting_count": 208,
       "top_titles": [
         {
           "title": "Design Verification Engineer",
@@ -44,7 +44,7 @@
       "top_skills": [
         {
           "skill": "SoC",
-          "count": 86
+          "count": 90
         },
         {
           "skill": "RF / Wireless",
@@ -52,7 +52,7 @@
         },
         {
           "skill": "RTL Design",
-          "count": 24
+          "count": 27
         },
         {
           "skill": "GPU Architecture",
@@ -76,15 +76,15 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 190,
+        "Mid": 196,
         "Manager": 9,
         "Senior": 3
       }
     },
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 123,
-      "posting_count": 150,
+      "role_count": 129,
+      "posting_count": 159,
       "top_titles": [
         {
           "title": "ML Engineer - Creator Studio",
@@ -96,6 +96,10 @@
         },
         {
           "title": "Senior Software Engineer, Vision Products Software",
+          "count": 4
+        },
+        {
+          "title": "CAD Automation and ML Engineer",
           "count": 4
         },
         {
@@ -113,35 +117,31 @@
         {
           "title": "Real-Time Computer Vision Architect",
           "count": 2
-        },
-        {
-          "title": "Hardware System Design Engineer - Apple Vision Pro",
-          "count": 2
         }
       ],
       "top_skills": [
         {
           "skill": "Foundation Models / LLM Inference",
-          "count": 22
+          "count": 23
+        },
+        {
+          "skill": "LLMs / Foundation Models",
+          "count": 18
         },
         {
           "skill": "AI & Data Platforms (AiDP)",
           "count": 14
         },
         {
-          "skill": "LLMs / Foundation Models",
-          "count": 13
-        },
-        {
           "skill": "Computer Vision",
           "count": 12
         },
         {
-          "skill": "3D Graphics / Rendering",
-          "count": 11
+          "skill": "visionOS",
+          "count": 12
         },
         {
-          "skill": "visionOS",
+          "skill": "3D Graphics / Rendering",
           "count": 11
         },
         {
@@ -150,11 +150,11 @@
         },
         {
           "skill": "iOS / iPadOS",
-          "count": 7
+          "count": 8
         },
         {
           "skill": "macOS",
-          "count": 6
+          "count": 7
         },
         {
           "skill": "Go",
@@ -162,8 +162,8 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 76,
-        "Senior": 51,
+        "Mid": 82,
+        "Senior": 54,
         "Manager": 17,
         "Staff": 5,
         "Principal": 1
@@ -258,8 +258,8 @@
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 64,
-      "posting_count": 82,
+      "role_count": 67,
+      "posting_count": 85,
       "top_titles": [
         {
           "title": "Merchandising Field Operations Program Manager",
@@ -313,14 +313,14 @@
         }
       ],
       "seniority_breakdown": {
-        "Manager": 63,
+        "Manager": 66,
         "Senior": 19
       }
     },
     {
       "name": "Infrastructure / SRE / Platform",
-      "role_count": 24,
-      "posting_count": 28,
+      "role_count": 25,
+      "posting_count": 29,
       "top_titles": [
         {
           "title": "Software Engineer: DevOps/Automation Engineer",
@@ -384,7 +384,7 @@
       "seniority_breakdown": {
         "Mid": 15,
         "Manager": 2,
-        "Senior": 10,
+        "Senior": 11,
         "Principal": 1
       }
     }
