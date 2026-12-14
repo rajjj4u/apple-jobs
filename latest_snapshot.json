@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-13T01:01:50+00:00",
+  "scraped_at": "2026-12-14T00:41:55+00:00",
   "total_listings": 1200,
-  "tech_role_count": 707,
+  "tech_role_count": 710,
   "top_categories": [
     {
       "name": "Apple Silicon / Hardware Engineering",
@@ -83,9 +83,13 @@
     },
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 129,
-      "posting_count": 159,
+      "role_count": 130,
+      "posting_count": 161,
       "top_titles": [
+        {
+          "title": "CAD Automation and ML Engineer",
+          "count": 6
+        },
         {
           "title": "ML Engineer - Creator Studio",
           "count": 5
@@ -96,10 +100,6 @@
         },
         {
           "title": "Senior Software Engineer, Vision Products Software",
-          "count": 4
-        },
-        {
-          "title": "CAD Automation and ML Engineer",
           "count": 4
         },
         {
@@ -126,7 +126,7 @@
         },
         {
           "skill": "LLMs / Foundation Models",
-          "count": 18
+          "count": 20
         },
         {
           "skill": "AI & Data Platforms (AiDP)",
@@ -162,17 +162,17 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 82,
+        "Mid": 83,
         "Senior": 54,
         "Manager": 17,
-        "Staff": 5,
+        "Staff": 6,
         "Principal": 1
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 112,
-      "posting_count": 158,
+      "role_count": 113,
+      "posting_count": 159,
       "top_titles": [
         {
           "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
@@ -210,7 +210,7 @@
       "top_skills": [
         {
           "skill": "iOS / iPadOS",
-          "count": 21
+          "count": 22
         },
         {
           "skill": "macOS",
@@ -250,8 +250,8 @@
         }
       ],
       "seniority_breakdown": {
+        "Senior": 42,
         "Mid": 108,
-        "Senior": 41,
         "Manager": 1,
         "Staff": 8
       }
