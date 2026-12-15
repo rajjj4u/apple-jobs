@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-14T00:41:55+00:00",
+  "scraped_at": "2026-12-15T06:23:48+00:00",
   "total_listings": 1200,
-  "tech_role_count": 710,
+  "tech_role_count": 698,
   "top_categories": [
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 138,
-      "posting_count": 208,
+      "role_count": 135,
+      "posting_count": 204,
       "top_titles": [
         {
           "title": "Design Verification Engineer",
@@ -44,7 +44,7 @@
       "top_skills": [
         {
           "skill": "SoC",
-          "count": 90
+          "count": 91
         },
         {
           "skill": "RF / Wireless",
@@ -71,25 +71,25 @@
           "count": 5
         },
         {
+          "skill": "Speech / Audio",
+          "count": 2
+        },
+        {
           "skill": "Signal Integrity",
           "count": 2
         }
       ],
       "seniority_breakdown": {
-        "Mid": 196,
-        "Manager": 9,
+        "Mid": 191,
+        "Manager": 10,
         "Senior": 3
       }
     },
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 130,
-      "posting_count": 161,
+      "role_count": 124,
+      "posting_count": 149,
       "top_titles": [
-        {
-          "title": "CAD Automation and ML Engineer",
-          "count": 6
-        },
         {
           "title": "ML Engineer - Creator Studio",
           "count": 5
@@ -107,41 +107,37 @@
           "count": 3
         },
         {
-          "title": "Senior ML Researcher: Multimodal LLM Post-Training",
-          "count": 3
-        },
-        {
-          "title": "Senior AR/VR Software Engineer - UI Frameworks, Vision Products Software",
-          "count": 3
+          "title": "Senior Machine Learning Engineer",
+          "count": 2
         },
         {
           "title": "Real-Time Computer Vision Architect",
+          "count": 2
+        },
+        {
+          "title": "Hardware System Design Engineer - Apple Vision Pro",
+          "count": 2
+        },
+        {
+          "title": "AIML - Machine Learning Researcher, MLR",
           "count": 2
         }
       ],
       "top_skills": [
         {
           "skill": "Foundation Models / LLM Inference",
-          "count": 23
-        },
-        {
-          "skill": "LLMs / Foundation Models",
-          "count": 20
+          "count": 19
         },
         {
           "skill": "AI & Data Platforms (AiDP)",
-          "count": 14
+          "count": 13
         },
         {
           "skill": "Computer Vision",
-          "count": 12
+          "count": 11
         },
         {
           "skill": "visionOS",
-          "count": 12
-        },
-        {
-          "skill": "3D Graphics / Rendering",
           "count": 11
         },
         {
@@ -149,34 +145,42 @@
           "count": 10
         },
         {
+          "skill": "LLMs / Foundation Models",
+          "count": 9
+        },
+        {
+          "skill": "3D Graphics / Rendering",
+          "count": 8
+        },
+        {
           "skill": "iOS / iPadOS",
           "count": 8
         },
         {
-          "skill": "macOS",
+          "skill": "Go",
           "count": 7
         },
         {
-          "skill": "Go",
-          "count": 6
+          "skill": "macOS",
+          "count": 7
         }
       ],
       "seniority_breakdown": {
-        "Mid": 83,
-        "Senior": 54,
-        "Manager": 17,
-        "Staff": 6,
+        "Manager": 19,
+        "Mid": 79,
+        "Senior": 45,
+        "Staff": 5,
         "Principal": 1
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 113,
+      "role_count": 112,
       "posting_count": 159,
       "top_titles": [
         {
           "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
-          "count": 10
+          "count": 11
         },
         {
           "title": "iOS Software Engineer - Video Applications",
@@ -187,11 +191,11 @@
           "count": 6
         },
         {
-          "title": "Performance Modeling Software Engineer, Platform Architecture",
-          "count": 6
+          "title": "Staff Backend Software Engineer, Platform Engineering",
+          "count": 5
         },
         {
-          "title": "Staff Backend Software Engineer, Platform Engineering",
+          "title": "Performance Modeling Software Engineer, Platform Architecture",
           "count": 5
         },
         {
@@ -214,11 +218,15 @@
         },
         {
           "skill": "macOS",
-          "count": 20
+          "count": 21
         },
         {
           "skill": "Swift",
-          "count": 14
+          "count": 15
+        },
+        {
+          "skill": "SwiftUI",
+          "count": 11
         },
         {
           "skill": "RF / Wireless",
@@ -226,18 +234,14 @@
         },
         {
           "skill": "Distributed Systems",
-          "count": 10
-        },
-        {
-          "skill": "SwiftUI",
-          "count": 10
-        },
-        {
-          "skill": "SoC",
-          "count": 8
+          "count": 9
         },
         {
           "skill": "iCloud",
+          "count": 7
+        },
+        {
+          "skill": "SoC",
           "count": 7
         },
         {
@@ -246,19 +250,19 @@
         },
         {
           "skill": "Speech / Audio",
-          "count": 5
+          "count": 4
         }
       ],
       "seniority_breakdown": {
-        "Senior": 42,
-        "Mid": 108,
+        "Senior": 41,
+        "Mid": 109,
         "Manager": 1,
         "Staff": 8
       }
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 67,
+      "role_count": 69,
       "posting_count": 85,
       "top_titles": [
         {
@@ -270,12 +274,12 @@
           "count": 4
         },
         {
-          "title": "Senior Compliance Project Manager, Wallet, Payments, and Commerce",
-          "count": 4
-        },
-        {
           "title": "Project Manager, AppleCare Technologies",
           "count": 3
+        },
+        {
+          "title": "Spaces Program Manager, Apple Services",
+          "count": 2
         },
         {
           "title": "Engineering Project Manager, Retail & Marcom Engineering",
@@ -296,6 +300,10 @@
       ],
       "top_skills": [
         {
+          "skill": "Go",
+          "count": 4
+        },
+        {
           "skill": "RF / Wireless",
           "count": 4
         },
@@ -306,21 +314,17 @@
         {
           "skill": "iCloud",
           "count": 2
-        },
-        {
-          "skill": "Go",
-          "count": 2
         }
       ],
       "seniority_breakdown": {
-        "Manager": 66,
-        "Senior": 19
+        "Manager": 71,
+        "Senior": 14
       }
     },
     {
       "name": "Infrastructure / SRE / Platform",
-      "role_count": 25,
-      "posting_count": 29,
+      "role_count": 24,
+      "posting_count": 28,
       "top_titles": [
         {
           "title": "Software Engineer: DevOps/Automation Engineer",
@@ -383,7 +387,7 @@
       ],
       "seniority_breakdown": {
         "Mid": 15,
-        "Manager": 2,
+        "Manager": 1,
         "Senior": 11,
         "Principal": 1
       }
