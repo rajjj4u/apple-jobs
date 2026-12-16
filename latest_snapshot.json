@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-15T06:23:48+00:00",
-  "total_listings": 1200,
-  "tech_role_count": 698,
+  "scraped_at": "2026-12-16T04:13:42+00:00",
+  "total_listings": 1180,
+  "tech_role_count": 691,
   "top_categories": [
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 135,
-      "posting_count": 204,
+      "role_count": 132,
+      "posting_count": 201,
       "top_titles": [
         {
           "title": "Design Verification Engineer",
@@ -44,19 +44,19 @@
       "top_skills": [
         {
           "skill": "SoC",
-          "count": 91
+          "count": 89
         },
         {
           "skill": "RF / Wireless",
-          "count": 34
+          "count": 32
         },
         {
           "skill": "RTL Design",
-          "count": 27
+          "count": 26
         },
         {
           "skill": "GPU Architecture",
-          "count": 23
+          "count": 22
         },
         {
           "skill": "CPU Architecture",
@@ -71,18 +71,18 @@
           "count": 5
         },
         {
-          "skill": "Speech / Audio",
-          "count": 2
+          "skill": "Signal Integrity",
+          "count": 3
         },
         {
-          "skill": "Signal Integrity",
+          "skill": "Speech / Audio",
           "count": 2
         }
       ],
       "seniority_breakdown": {
         "Mid": 191,
-        "Manager": 10,
-        "Senior": 3
+        "Manager": 8,
+        "Senior": 2
       }
     },
     {
@@ -107,6 +107,10 @@
           "count": 3
         },
         {
+          "title": "AR/VR Software Engineer - Spatial System UI, Vision Products Software",
+          "count": 2
+        },
+        {
           "title": "Senior Machine Learning Engineer",
           "count": 2
         },
@@ -117,16 +121,12 @@
         {
           "title": "Hardware System Design Engineer - Apple Vision Pro",
           "count": 2
-        },
-        {
-          "title": "AIML - Machine Learning Researcher, MLR",
-          "count": 2
         }
       ],
       "top_skills": [
         {
           "skill": "Foundation Models / LLM Inference",
-          "count": 19
+          "count": 17
         },
         {
           "skill": "AI & Data Platforms (AiDP)",
@@ -134,7 +134,7 @@
         },
         {
           "skill": "Computer Vision",
-          "count": 11
+          "count": 12
         },
         {
           "skill": "visionOS",
@@ -166,25 +166,21 @@
         }
       ],
       "seniority_breakdown": {
-        "Manager": 19,
-        "Mid": 79,
-        "Senior": 45,
+        "Mid": 82,
+        "Senior": 43,
+        "Manager": 18,
         "Staff": 5,
         "Principal": 1
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 112,
-      "posting_count": 159,
+      "role_count": 108,
+      "posting_count": 150,
       "top_titles": [
         {
           "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
           "count": 11
-        },
-        {
-          "title": "iOS Software Engineer - Video Applications",
-          "count": 7
         },
         {
           "title": "Software Engineer - Frameworks - Video Applications",
@@ -195,7 +191,7 @@
           "count": 5
         },
         {
-          "title": "Performance Modeling Software Engineer, Platform Architecture",
+          "title": "iOS Software Engineer - Video Applications",
           "count": 5
         },
         {
@@ -209,20 +205,24 @@
         {
           "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
           "count": 4
+        },
+        {
+          "title": "Embedded Real Time Critical Control Firmware Engineer",
+          "count": 4
         }
       ],
       "top_skills": [
         {
-          "skill": "iOS / iPadOS",
-          "count": 22
+          "skill": "macOS",
+          "count": 20
         },
         {
-          "skill": "macOS",
-          "count": 21
+          "skill": "iOS / iPadOS",
+          "count": 17
         },
         {
           "skill": "Swift",
-          "count": 15
+          "count": 14
         },
         {
           "skill": "SwiftUI",
@@ -233,37 +233,37 @@
           "count": 11
         },
         {
-          "skill": "Distributed Systems",
-          "count": 9
-        },
-        {
           "skill": "iCloud",
-          "count": 7
+          "count": 8
         },
         {
-          "skill": "SoC",
-          "count": 7
+          "skill": "Distributed Systems",
+          "count": 8
+        },
+        {
+          "skill": "watchOS",
+          "count": 5
         },
         {
           "skill": "visionOS",
-          "count": 6
+          "count": 4
         },
         {
-          "skill": "Speech / Audio",
+          "skill": "CloudKit",
           "count": 4
         }
       ],
       "seniority_breakdown": {
-        "Senior": 41,
-        "Mid": 109,
-        "Manager": 1,
+        "Mid": 98,
+        "Manager": 2,
+        "Senior": 42,
         "Staff": 8
       }
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 69,
-      "posting_count": 85,
+      "role_count": 72,
+      "posting_count": 90,
       "top_titles": [
         {
           "title": "Merchandising Field Operations Program Manager",
@@ -278,6 +278,14 @@
           "count": 3
         },
         {
+          "title": "Product Manager - Auction",
+          "count": 2
+        },
+        {
+          "title": "Senior Program Manager, WW Supply Demand Planning BPR",
+          "count": 2
+        },
+        {
           "title": "Spaces Program Manager, Apple Services",
           "count": 2
         },
@@ -288,24 +296,16 @@
         {
           "title": "SOX PMO Project Manager",
           "count": 2
-        },
-        {
-          "title": "Senior Program Manager, Finance Transformation",
-          "count": 2
-        },
-        {
-          "title": "Data Center Construction Project Manager",
-          "count": 2
         }
       ],
       "top_skills": [
         {
-          "skill": "Go",
+          "skill": "RF / Wireless",
           "count": 4
         },
         {
-          "skill": "RF / Wireless",
-          "count": 4
+          "skill": "Go",
+          "count": 3
         },
         {
           "skill": "Combine",
@@ -317,79 +317,70 @@
         }
       ],
       "seniority_breakdown": {
-        "Manager": 71,
+        "Manager": 76,
         "Senior": 14
       }
     },
     {
-      "name": "Infrastructure / SRE / Platform",
-      "role_count": 24,
-      "posting_count": 28,
+      "name": "QA / Test / SDET",
+      "role_count": 28,
+      "posting_count": 31,
       "top_titles": [
         {
-          "title": "Software Engineer: DevOps/Automation Engineer",
+          "title": "Product Quality Engineer",
           "count": 3
         },
         {
-          "title": "Senior Site Reliability Engineer \u2013 Cloud Platform & ML Infrastructure",
+          "title": "RFIC Test Engineer",
+          "count": 3
+        },
+        {
+          "title": "Quality Engineer - Health Software",
           "count": 2
         },
         {
-          "title": "Embedded Software Infrastructure Engineer",
-          "count": 2
-        },
-        {
-          "title": "Senior ML Infrastructure Engineer - VE Algorithms",
-          "count": 2
-        },
-        {
-          "title": "Site Reliability Engineer \u2014 Info Apps",
-          "count": 2
-        },
-        {
-          "title": "DevOps Engineer",
+          "title": "Modem System Test Engineer - Wireless Technologies and Ecosystems",
           "count": 1
         },
         {
-          "title": "Software Developer Platform SRE",
+          "title": "SDET Wi-Fi Engineering - Wireless Technologies & Ecosystems",
           "count": 1
         },
         {
-          "title": "Software Engineering Manager, DevOps - Retail Engineering Apps & Services",
+          "title": "Embedded Runtimes Quality Engineer, Core OS",
+          "count": 1
+        },
+        {
+          "title": "Software Development Engineer in Test",
+          "count": 1
+        },
+        {
+          "title": "Screening & Integration Engineer, Watch Software, Sensing & Connectivity",
           "count": 1
         }
       ],
       "top_skills": [
         {
-          "skill": "ML Infrastructure",
-          "count": 5
+          "skill": "RF / Wireless",
+          "count": 8
         },
         {
-          "skill": "Go",
-          "count": 3
-        },
-        {
-          "skill": "AI & Data Platforms (AiDP)",
+          "skill": "iOS / iPadOS",
           "count": 2
         },
         {
-          "skill": "iCloud",
+          "skill": "watchOS",
           "count": 2
         },
         {
-          "skill": "SoC",
-          "count": 2
-        },
-        {
-          "skill": "Distributed Systems",
+          "skill": "Combine",
           "count": 2
         }
       ],
       "seniority_breakdown": {
-        "Mid": 15,
-        "Manager": 1,
-        "Senior": 11,
-        "Principal": 1
+        "Mid": 29,
+        "Senior": 1,
+        "Manager": 1
       }
     }
   ],
@@ -431,26 +422,6 @@
       ]
     },
     {
-      "title": "Staff / Principal ML Infrastructure Engineer",
-      "category": "Infrastructure / SRE / Platform",
-      "seniority": "Principal",
-      "salary_band": "$200K \u2013 $400K+",
-      "posting_count": 1,
-      "top_skills": [
-        {
-          "skill": "Foundation Models / LLM Inference",
-          "count": 1
-        },
-        {
-          "skill": "ML Infrastructure",
-          "count": 1
-        }
-      ],
-      "sample_locations": [
-        "Cupertino"
-      ]
-    },
-    {
       "title": "Senior Software Engineer, Apple Ads",
       "category": "Software Engineering (iOS/macOS/Services/Core OS)",
       "seniority": "Staff",
@@ -472,6 +443,17 @@
       "sample_locations": [
         "Austin",
         "Culver City",
+        "Cupertino"
+      ]
+    },
+    {
+      "title": "Senior Machine Learning Engineer \u2013 Ads Signals Intelligence & Information Retrieval",
+      "category": "ML / AI / Generative AI",
+      "seniority": "Staff",
+      "salary_band": "$200K \u2013 $380K",
+      "posting_count": 2,
+      "top_skills": [],
+      "sample_locations": [
         "Cupertino"
       ]
     }
