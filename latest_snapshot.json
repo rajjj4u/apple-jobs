@@ -1,17 +1,101 @@
 {
-  "scraped_at": "2026-12-16T04:13:42+00:00",
-  "total_listings": 1180,
-  "tech_role_count": 691,
+  "scraped_at": "2026-12-16T19:22:59+00:00",
+  "total_listings": 1200,
+  "tech_role_count": 698,
   "top_categories": [
     {
-      "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 132,
-      "posting_count": 201,
+      "name": "ML / AI / Generative AI",
+      "role_count": 126,
+      "posting_count": 152,
       "top_titles": [
         {
-          "title": "Design Verification Engineer",
+          "title": "ML Engineer - Creator Studio",
+          "count": 5
+        },
+        {
+          "title": "WW Consulting Engineer \u2013 AI/ML",
+          "count": 5
+        },
+        {
+          "title": "Senior Software Engineer, Vision Products Software",
+          "count": 4
+        },
+        {
+          "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
+          "count": 3
+        },
+        {
+          "title": "AppleCare Technologies BPR Project Manager, Generative AI",
+          "count": 2
+        },
+        {
+          "title": "AR/VR Software Engineer - Spatial System UI, Vision Products Software",
+          "count": 2
+        },
+        {
+          "title": "Senior Machine Learning Engineer",
+          "count": 2
+        },
+        {
+          "title": "Real-Time Computer Vision Architect",
+          "count": 2
+        }
+      ],
+      "top_skills": [
+        {
+          "skill": "Foundation Models / LLM Inference",
+          "count": 18
+        },
+        {
+          "skill": "visionOS",
+          "count": 13
+        },
+        {
+          "skill": "AI & Data Platforms (AiDP)",
+          "count": 13
+        },
+        {
+          "skill": "Computer Vision",
           "count": 12
         },
+        {
+          "skill": "LLMs / Foundation Models",
+          "count": 10
+        },
+        {
+          "skill": "Metal",
+          "count": 10
+        },
+        {
+          "skill": "3D Graphics / Rendering",
+          "count": 8
+        },
+        {
+          "skill": "iOS / iPadOS",
+          "count": 8
+        },
+        {
+          "skill": "Go",
+          "count": 7
+        },
+        {
+          "skill": "macOS",
+          "count": 7
+        }
+      ],
+      "seniority_breakdown": {
+        "Manager": 20,
+        "Mid": 82,
+        "Senior": 44,
+        "Staff": 5,
+        "Principal": 1
+      }
+    },
+    {
+      "name": "Apple Silicon / Hardware Engineering",
+      "role_count": 125,
+      "posting_count": 196,
+      "top_titles": [
         {
           "title": "SoC Validation Engineer",
           "count": 8
@@ -37,6 +121,10 @@
           "count": 6
         },
         {
+          "title": "Design Verification Engineer",
+          "count": 6
+        },
+        {
           "title": "CAD Engineer, Static Timing Analysis and Silicon Optimization",
           "count": 6
         }
@@ -44,23 +132,23 @@
       "top_skills": [
         {
           "skill": "SoC",
-          "count": 89
+          "count": 92
         },
         {
           "skill": "RF / Wireless",
-          "count": 32
+          "count": 33
         },
         {
           "skill": "RTL Design",
-          "count": 26
+          "count": 27
         },
         {
           "skill": "GPU Architecture",
-          "count": 22
+          "count": 23
         },
         {
           "skill": "CPU Architecture",
-          "count": 18
+          "count": 17
         },
         {
           "skill": "ASIC Design",
@@ -72,7 +160,7 @@
         },
         {
           "skill": "Signal Integrity",
-          "count": 3
+          "count": 4
         },
         {
           "skill": "Speech / Audio",
@@ -80,107 +168,23 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 191,
-        "Manager": 8,
-        "Senior": 2
-      }
-    },
-    {
-      "name": "ML / AI / Generative AI",
-      "role_count": 124,
-      "posting_count": 149,
-      "top_titles": [
-        {
-          "title": "ML Engineer - Creator Studio",
-          "count": 5
-        },
-        {
-          "title": "WW Consulting Engineer \u2013 AI/ML",
-          "count": 5
-        },
-        {
-          "title": "Senior Software Engineer, Vision Products Software",
-          "count": 4
-        },
-        {
-          "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
-          "count": 3
-        },
-        {
-          "title": "AR/VR Software Engineer - Spatial System UI, Vision Products Software",
-          "count": 2
-        },
-        {
-          "title": "Senior Machine Learning Engineer",
-          "count": 2
-        },
-        {
-          "title": "Real-Time Computer Vision Architect",
-          "count": 2
-        },
-        {
-          "title": "Hardware System Design Engineer - Apple Vision Pro",
-          "count": 2
-        }
-      ],
-      "top_skills": [
-        {
-          "skill": "Foundation Models / LLM Inference",
-          "count": 17
-        },
-        {
-          "skill": "AI & Data Platforms (AiDP)",
-          "count": 13
-        },
-        {
-          "skill": "Computer Vision",
-          "count": 12
-        },
-        {
-          "skill": "visionOS",
-          "count": 11
-        },
-        {
-          "skill": "Metal",
-          "count": 10
-        },
-        {
-          "skill": "LLMs / Foundation Models",
-          "count": 9
-        },
-        {
-          "skill": "3D Graphics / Rendering",
-          "count": 8
-        },
-        {
-          "skill": "iOS / iPadOS",
-          "count": 8
-        },
-        {
-          "skill": "Go",
-          "count": 7
-        },
-        {
-          "skill": "macOS",
-          "count": 7
-        }
-      ],
-      "seniority_breakdown": {
-        "Mid": 82,
-        "Senior": 43,
-        "Manager": 18,
-        "Staff": 5,
-        "Principal": 1
+        "Senior": 4,
+        "Mid": 181,
+        "Manager": 11
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 108,
-      "posting_count": 150,
+      "role_count": 110,
+      "posting_count": 153,
       "top_titles": [
         {
           "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
           "count": 11
+        },
+        {
+          "title": "iOS Software Engineer - Video Applications",
+          "count": 7
         },
         {
           "title": "Software Engineer - Frameworks - Video Applications",
@@ -188,10 +192,6 @@
         },
         {
           "title": "Staff Backend Software Engineer, Platform Engineering",
-          "count": 5
-        },
-        {
-          "title": "iOS Software Engineer - Video Applications",
           "count": 5
         },
         {
@@ -214,15 +214,15 @@
       "top_skills": [
         {
           "skill": "macOS",
-          "count": 20
+          "count": 21
         },
         {
           "skill": "iOS / iPadOS",
-          "count": 17
+          "count": 19
         },
         {
           "skill": "Swift",
-          "count": 14
+          "count": 15
         },
         {
           "skill": "SwiftUI",
@@ -233,11 +233,11 @@
           "count": 11
         },
         {
-          "skill": "iCloud",
-          "count": 8
+          "skill": "Distributed Systems",
+          "count": 9
         },
         {
-          "skill": "Distributed Systems",
+          "skill": "iCloud",
           "count": 8
         },
         {
@@ -246,24 +246,24 @@
         },
         {
           "skill": "visionOS",
-          "count": 4
+          "count": 5
         },
         {
-          "skill": "CloudKit",
+          "skill": "Speech / Audio",
           "count": 4
         }
       ],
       "seniority_breakdown": {
-        "Mid": 98,
+        "Mid": 100,
         "Manager": 2,
         "Senior": 42,
-        "Staff": 8
+        "Staff": 9
       }
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 72,
-      "posting_count": 90,
+      "role_count": 77,
+      "posting_count": 96,
       "top_titles": [
         {
           "title": "Merchandising Field Operations Program Manager",
@@ -278,23 +278,23 @@
           "count": 3
         },
         {
+          "title": "Product Manager, Conversational AI (Voice) \u2013 AppleCare Digital",
+          "count": 2
+        },
+        {
+          "title": "Senior Product Manager, Forecast & Supply Automation and Analytics",
+          "count": 2
+        },
+        {
+          "title": "Technical Program Manager - Camera/Depth",
+          "count": 2
+        },
+        {
           "title": "Product Manager - Auction",
           "count": 2
         },
         {
           "title": "Senior Program Manager, WW Supply Demand Planning BPR",
-          "count": 2
-        },
-        {
-          "title": "Spaces Program Manager, Apple Services",
-          "count": 2
-        },
-        {
-          "title": "Engineering Project Manager, Retail & Marcom Engineering",
-          "count": 2
-        },
-        {
-          "title": "SOX PMO Project Manager",
           "count": 2
         }
       ],
@@ -317,19 +317,15 @@
         }
       ],
       "seniority_breakdown": {
-        "Manager": 76,
-        "Senior": 14
+        "Manager": 81,
+        "Senior": 15
       }
     },
     {
       "name": "QA / Test / SDET",
-      "role_count": 28,
-      "posting_count": 31,
+      "role_count": 25,
+      "posting_count": 28,
       "top_titles": [
-        {
-          "title": "Product Quality Engineer",
-          "count": 3
-        },
         {
           "title": "RFIC Test Engineer",
           "count": 3
@@ -340,6 +336,10 @@
         },
         {
           "title": "Modem System Test Engineer - Wireless Technologies and Ecosystems",
+          "count": 1
+        },
+        {
+          "title": "Manufacturing Quality Engineer (MQE) - Watch",
           "count": 1
         },
         {
@@ -378,7 +378,7 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 29,
+        "Mid": 26,
         "Senior": 1,
         "Manager": 1
       }
