@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-16T19:22:59+00:00",
+  "scraped_at": "2026-12-17T15:42:56+00:00",
   "total_listings": 1200,
-  "tech_role_count": 698,
+  "tech_role_count": 700,
   "top_categories": [
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 126,
-      "posting_count": 152,
+      "role_count": 133,
+      "posting_count": 158,
       "top_titles": [
         {
           "title": "ML Engineer - Creator Studio",
@@ -44,7 +44,7 @@
       "top_skills": [
         {
           "skill": "Foundation Models / LLM Inference",
-          "count": 18
+          "count": 15
         },
         {
           "skill": "visionOS",
@@ -52,19 +52,23 @@
         },
         {
           "skill": "AI & Data Platforms (AiDP)",
-          "count": 13
+          "count": 12
         },
         {
           "skill": "Computer Vision",
           "count": 12
         },
         {
-          "skill": "LLMs / Foundation Models",
+          "skill": "Metal",
           "count": 10
         },
         {
-          "skill": "Metal",
-          "count": 10
+          "skill": "LLMs / Foundation Models",
+          "count": 9
+        },
+        {
+          "skill": "Speech / Audio",
+          "count": 8
         },
         {
           "skill": "3D Graphics / Rendering",
@@ -77,24 +81,20 @@
         {
           "skill": "Go",
           "count": 7
-        },
-        {
-          "skill": "macOS",
-          "count": 7
         }
       ],
       "seniority_breakdown": {
-        "Manager": 20,
-        "Mid": 82,
-        "Senior": 44,
+        "Senior": 45,
+        "Manager": 18,
+        "Mid": 89,
         "Staff": 5,
         "Principal": 1
       }
     },
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 125,
-      "posting_count": 196,
+      "role_count": 121,
+      "posting_count": 190,
       "top_titles": [
         {
           "title": "SoC Validation Engineer",
@@ -117,34 +117,34 @@
           "count": 6
         },
         {
-          "title": "Cellular ASIC Design Engineer",
-          "count": 6
-        },
-        {
           "title": "Design Verification Engineer",
           "count": 6
         },
         {
           "title": "CAD Engineer, Static Timing Analysis and Silicon Optimization",
           "count": 6
+        },
+        {
+          "title": "FE RTL - CAD Engineer",
+          "count": 5
         }
       ],
       "top_skills": [
         {
           "skill": "SoC",
-          "count": 92
+          "count": 87
         },
         {
           "skill": "RF / Wireless",
-          "count": 33
+          "count": 32
         },
         {
           "skill": "RTL Design",
-          "count": 27
+          "count": 26
         },
         {
           "skill": "GPU Architecture",
-          "count": 23
+          "count": 22
         },
         {
           "skill": "CPU Architecture",
@@ -152,7 +152,7 @@
         },
         {
           "skill": "ASIC Design",
-          "count": 9
+          "count": 6
         },
         {
           "skill": "FPGA",
@@ -160,7 +160,7 @@
         },
         {
           "skill": "Signal Integrity",
-          "count": 4
+          "count": 3
         },
         {
           "skill": "Speech / Audio",
@@ -168,23 +168,19 @@
         }
       ],
       "seniority_breakdown": {
-        "Senior": 4,
-        "Mid": 181,
-        "Manager": 11
+        "Manager": 10,
+        "Senior": 3,
+        "Mid": 177
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 110,
-      "posting_count": 153,
+      "role_count": 106,
+      "posting_count": 147,
       "top_titles": [
         {
           "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
           "count": 11
-        },
-        {
-          "title": "iOS Software Engineer - Video Applications",
-          "count": 7
         },
         {
           "title": "Software Engineer - Frameworks - Video Applications",
@@ -195,8 +191,8 @@
           "count": 5
         },
         {
-          "title": "Senior Software Engineer, Apple Ads",
-          "count": 4
+          "title": "iOS Software Engineer - Video Applications",
+          "count": 5
         },
         {
           "title": "Embedded 5G/4G Cellular Physical Layer Data Path Signal Processing Firmware Engineer",
@@ -209,16 +205,20 @@
         {
           "title": "Embedded Real Time Critical Control Firmware Engineer",
           "count": 4
+        },
+        {
+          "title": "Camera Embedded Software Engineer",
+          "count": 3
         }
       ],
       "top_skills": [
         {
           "skill": "macOS",
-          "count": 21
+          "count": 20
         },
         {
           "skill": "iOS / iPadOS",
-          "count": 19
+          "count": 16
         },
         {
           "skill": "Swift",
@@ -233,11 +233,11 @@
           "count": 11
         },
         {
-          "skill": "Distributed Systems",
-          "count": 9
+          "skill": "iCloud",
+          "count": 8
         },
         {
-          "skill": "iCloud",
+          "skill": "Distributed Systems",
           "count": 8
         },
         {
@@ -246,24 +246,24 @@
         },
         {
           "skill": "visionOS",
-          "count": 5
+          "count": 4
         },
         {
-          "skill": "Speech / Audio",
+          "skill": "CloudKit",
           "count": 4
         }
       ],
       "seniority_breakdown": {
-        "Mid": 100,
+        "Mid": 97,
+        "Staff": 9,
         "Manager": 2,
-        "Senior": 42,
-        "Staff": 9
+        "Senior": 39
       }
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 77,
-      "posting_count": 96,
+      "role_count": 84,
+      "posting_count": 104,
       "top_titles": [
         {
           "title": "Merchandising Field Operations Program Manager",
@@ -274,8 +274,8 @@
           "count": 4
         },
         {
-          "title": "Project Manager, AppleCare Technologies",
-          "count": 3
+          "title": "Product Manager, Finance Transformation:  Lease Accounting & Payments",
+          "count": 2
         },
         {
           "title": "Product Manager, Conversational AI (Voice) \u2013 AppleCare Digital",
@@ -317,14 +317,14 @@
         }
       ],
       "seniority_breakdown": {
-        "Manager": 81,
+        "Manager": 89,
         "Senior": 15
       }
     },
     {
       "name": "QA / Test / SDET",
-      "role_count": 25,
-      "posting_count": 28,
+      "role_count": 27,
+      "posting_count": 30,
       "top_titles": [
         {
           "title": "RFIC Test Engineer",
@@ -333,6 +333,18 @@
         {
           "title": "Quality Engineer - Health Software",
           "count": 2
+        },
+        {
+          "title": "Machine Translation Quality Engineer",
+          "count": 1
+        },
+        {
+          "title": "Manufacturing Quality Engineer (MQE) - Thermal",
+          "count": 1
+        },
+        {
+          "title": "Software Development Engineer in Test, Full Stack, Creativity Apps",
+          "count": 1
         },
         {
           "title": "Modem System Test Engineer - Wireless Technologies and Ecosystems",
@@ -345,18 +357,6 @@
         {
           "title": "SDET Wi-Fi Engineering - Wireless Technologies & Ecosystems",
           "count": 1
-        },
-        {
-          "title": "Embedded Runtimes Quality Engineer, Core OS",
-          "count": 1
-        },
-        {
-          "title": "Software Development Engineer in Test",
-          "count": 1
-        },
-        {
-          "title": "Screening & Integration Engineer, Watch Software, Sensing & Connectivity",
-          "count": 1
         }
       ],
       "top_skills": [
@@ -366,6 +366,10 @@
         },
         {
           "skill": "iOS / iPadOS",
+          "count": 3
+        },
+        {
+          "skill": "macOS",
           "count": 2
         },
         {
@@ -378,7 +382,7 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 26,
+        "Mid": 28,
         "Senior": 1,
         "Manager": 1
       }
@@ -422,18 +426,6 @@
       ]
     },
     {
-      "title": "Senior Software Engineer, Apple Ads",
-      "category": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "seniority": "Staff",
-      "salary_band": "$200K \u2013 $380K",
-      "posting_count": 5,
-      "top_skills": [],
-      "sample_locations": [
-        "Cupertino",
-        "Austin"
-      ]
-    },
-    {
       "title": "Staff Backend Software Engineer, Platform Engineering",
       "category": "Software Engineering (iOS/macOS/Services/Core OS)",
       "seniority": "Staff",
@@ -444,6 +436,18 @@
         "Austin",
         "Culver City",
         "Cupertino"
+      ]
+    },
+    {
+      "title": "Senior Software Engineer, Apple Ads",
+      "category": "Software Engineering (iOS/macOS/Services/Core OS)",
+      "seniority": "Staff",
+      "salary_band": "$200K \u2013 $380K",
+      "posting_count": 4,
+      "top_skills": [],
+      "sample_locations": [
+        "Cupertino",
+        "Austin"
       ]
     },
     {
