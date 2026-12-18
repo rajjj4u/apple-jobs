@@ -1,28 +1,28 @@
 {
-  "scraped_at": "2026-12-17T15:42:56+00:00",
+  "scraped_at": "2026-12-18T15:41:00+00:00",
   "total_listings": 1200,
-  "tech_role_count": 700,
+  "tech_role_count": 697,
   "top_categories": [
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 133,
-      "posting_count": 158,
+      "role_count": 134,
+      "posting_count": 159,
       "top_titles": [
+        {
+          "title": "WW Consulting Engineer \u2013 AI/ML",
+          "count": 6
+        },
         {
           "title": "ML Engineer - Creator Studio",
           "count": 5
         },
         {
-          "title": "WW Consulting Engineer \u2013 AI/ML",
-          "count": 5
-        },
-        {
-          "title": "Senior Software Engineer, Vision Products Software",
-          "count": 4
-        },
-        {
           "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
           "count": 3
+        },
+        {
+          "title": "AIML - Machine Learning Research",
+          "count": 2
         },
         {
           "title": "AppleCare Technologies BPR Project Manager, Generative AI",
@@ -44,34 +44,26 @@
       "top_skills": [
         {
           "skill": "Foundation Models / LLM Inference",
-          "count": 15
+          "count": 16
         },
         {
           "skill": "visionOS",
           "count": 13
         },
         {
+          "skill": "LLMs / Foundation Models",
+          "count": 11
+        },
+        {
           "skill": "AI & Data Platforms (AiDP)",
-          "count": 12
+          "count": 11
         },
         {
           "skill": "Computer Vision",
-          "count": 12
-        },
-        {
-          "skill": "Metal",
-          "count": 10
-        },
-        {
-          "skill": "LLMs / Foundation Models",
-          "count": 9
+          "count": 11
         },
         {
           "skill": "Speech / Audio",
-          "count": 8
-        },
-        {
-          "skill": "3D Graphics / Rendering",
           "count": 8
         },
         {
@@ -81,12 +73,20 @@
         {
           "skill": "Go",
           "count": 7
+        },
+        {
+          "skill": "macOS",
+          "count": 7
+        },
+        {
+          "skill": "3D Graphics / Rendering",
+          "count": 6
         }
       ],
       "seniority_breakdown": {
-        "Senior": 45,
+        "Senior": 43,
+        "Mid": 92,
         "Manager": 18,
-        "Mid": 89,
         "Staff": 5,
         "Principal": 1
       }
@@ -97,11 +97,11 @@
       "posting_count": 190,
       "top_titles": [
         {
-          "title": "SoC Validation Engineer",
-          "count": 8
+          "title": "SRAM Circuit Design Engineer",
+          "count": 9
         },
         {
-          "title": "SRAM Circuit Design Engineer",
+          "title": "SoC Validation Engineer",
           "count": 8
         },
         {
@@ -132,7 +132,7 @@
       "top_skills": [
         {
           "skill": "SoC",
-          "count": 87
+          "count": 90
         },
         {
           "skill": "RF / Wireless",
@@ -144,11 +144,11 @@
         },
         {
           "skill": "GPU Architecture",
-          "count": 22
+          "count": 25
         },
         {
           "skill": "CPU Architecture",
-          "count": 17
+          "count": 18
         },
         {
           "skill": "ASIC Design",
@@ -159,24 +159,28 @@
           "count": 5
         },
         {
+          "skill": "Speech / Audio",
+          "count": 4
+        },
+        {
           "skill": "Signal Integrity",
           "count": 3
         },
         {
-          "skill": "Speech / Audio",
+          "skill": "Power Integrity",
           "count": 2
         }
       ],
       "seniority_breakdown": {
+        "Mid": 177,
         "Manager": 10,
-        "Senior": 3,
-        "Mid": 177
+        "Senior": 3
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 106,
-      "posting_count": 147,
+      "role_count": 103,
+      "posting_count": 143,
       "top_titles": [
         {
           "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
@@ -195,6 +199,10 @@
           "count": 5
         },
         {
+          "title": "Camera Embedded Software Engineer",
+          "count": 4
+        },
+        {
           "title": "Embedded 5G/4G Cellular Physical Layer Data Path Signal Processing Firmware Engineer",
           "count": 4
         },
@@ -205,20 +213,16 @@
         {
           "title": "Embedded Real Time Critical Control Firmware Engineer",
           "count": 4
-        },
-        {
-          "title": "Camera Embedded Software Engineer",
-          "count": 3
         }
       ],
       "top_skills": [
         {
           "skill": "macOS",
-          "count": 20
+          "count": 21
         },
         {
           "skill": "iOS / iPadOS",
-          "count": 16
+          "count": 17
         },
         {
           "skill": "Swift",
@@ -230,7 +234,7 @@
         },
         {
           "skill": "RF / Wireless",
-          "count": 11
+          "count": 9
         },
         {
           "skill": "iCloud",
@@ -238,15 +242,15 @@
         },
         {
           "skill": "Distributed Systems",
-          "count": 8
+          "count": 7
         },
         {
           "skill": "watchOS",
-          "count": 5
+          "count": 6
         },
         {
           "skill": "visionOS",
-          "count": 4
+          "count": 5
         },
         {
           "skill": "CloudKit",
@@ -254,16 +258,16 @@
         }
       ],
       "seniority_breakdown": {
+        "Senior": 37,
         "Mid": 97,
-        "Staff": 9,
-        "Manager": 2,
-        "Senior": 39
+        "Staff": 7,
+        "Manager": 2
       }
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 84,
-      "posting_count": 104,
+      "role_count": 85,
+      "posting_count": 105,
       "top_titles": [
         {
           "title": "Merchandising Field Operations Program Manager",
@@ -272,6 +276,14 @@
         {
           "title": "Program Manager, Places PMO",
           "count": 4
+        },
+        {
+          "title": "Integrated Program Manager- Places PMO",
+          "count": 2
+        },
+        {
+          "title": "Engineering Program Manager - Camera & Depth",
+          "count": 2
         },
         {
           "title": "Product Manager, Finance Transformation:  Lease Accounting & Payments",
@@ -288,21 +300,9 @@
         {
           "title": "Technical Program Manager - Camera/Depth",
           "count": 2
-        },
-        {
-          "title": "Product Manager - Auction",
-          "count": 2
-        },
-        {
-          "title": "Senior Program Manager, WW Supply Demand Planning BPR",
-          "count": 2
         }
       ],
       "top_skills": [
-        {
-          "skill": "RF / Wireless",
-          "count": 4
-        },
         {
           "skill": "Go",
           "count": 3
@@ -314,26 +314,26 @@
         {
           "skill": "iCloud",
           "count": 2
+        },
+        {
+          "skill": "Spark",
+          "count": 2
+        },
+        {
+          "skill": "RF / Wireless",
+          "count": 2
         }
       ],
       "seniority_breakdown": {
-        "Manager": 89,
+        "Manager": 90,
         "Senior": 15
       }
     },
     {
       "name": "QA / Test / SDET",
-      "role_count": 27,
-      "posting_count": 30,
+      "role_count": 26,
+      "posting_count": 26,
       "top_titles": [
-        {
-          "title": "RFIC Test Engineer",
-          "count": 3
-        },
-        {
-          "title": "Quality Engineer - Health Software",
-          "count": 2
-        },
         {
           "title": "Machine Translation Quality Engineer",
           "count": 1
@@ -357,12 +357,20 @@
         {
           "title": "SDET Wi-Fi Engineering - Wireless Technologies & Ecosystems",
           "count": 1
+        },
+        {
+          "title": "Embedded Runtimes Quality Engineer, Core OS",
+          "count": 1
+        },
+        {
+          "title": "Software Development Engineer in Test",
+          "count": 1
         }
       ],
       "top_skills": [
         {
           "skill": "RF / Wireless",
-          "count": 8
+          "count": 6
         },
         {
           "skill": "iOS / iPadOS",
@@ -382,7 +390,7 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 28,
+        "Mid": 24,
         "Senior": 1,
         "Manager": 1
       }
@@ -406,26 +414,6 @@
       ]
     },
     {
-      "title": "Principal Security Architect, Data Center Security",
-      "category": "Security / Cryptography",
-      "seniority": "Principal",
-      "salary_band": "$200K \u2013 $400K+",
-      "posting_count": 1,
-      "top_skills": [
-        {
-          "skill": "SoC",
-          "count": 1
-        },
-        {
-          "skill": "Cryptography",
-          "count": 1
-        }
-      ],
-      "sample_locations": [
-        "Seattle"
-      ]
-    },
-    {
       "title": "Staff Backend Software Engineer, Platform Engineering",
       "category": "Software Engineering (iOS/macOS/Services/Core OS)",
       "seniority": "Staff",
@@ -446,8 +434,8 @@
       "posting_count": 4,
       "top_skills": [],
       "sample_locations": [
-        "Cupertino",
-        "Austin"
+        "Austin",
+        "Cupertino"
       ]
     },
     {
@@ -456,6 +444,17 @@
       "seniority": "Staff",
       "salary_band": "$200K \u2013 $380K",
       "posting_count": 2,
+      "top_skills": [],
+      "sample_locations": [
+        "Cupertino"
+      ]
+    },
+    {
+      "title": "AIML - Staff Machine Learning Engineer, Responsible AI and Safety",
+      "category": "ML / AI / Generative AI",
+      "seniority": "Staff",
+      "salary_band": "$200K \u2013 $380K",
+      "posting_count": 1,
       "top_skills": [],
       "sample_locations": [
         "Cupertino"
