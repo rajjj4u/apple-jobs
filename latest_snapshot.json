@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-18T15:41:00+00:00",
+  "scraped_at": "2026-12-19T14:56:11+00:00",
   "total_listings": 1200,
-  "tech_role_count": 697,
+  "tech_role_count": 670,
   "top_categories": [
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 134,
-      "posting_count": 159,
+      "role_count": 130,
+      "posting_count": 154,
       "top_titles": [
         {
           "title": "WW Consulting Engineer \u2013 AI/ML",
@@ -47,54 +47,55 @@
           "count": 16
         },
         {
+          "skill": "Computer Vision",
+          "count": 12
+        },
+        {
           "skill": "visionOS",
-          "count": 13
+          "count": 12
         },
         {
           "skill": "LLMs / Foundation Models",
-          "count": 11
+          "count": 10
         },
         {
           "skill": "AI & Data Platforms (AiDP)",
-          "count": 11
-        },
-        {
-          "skill": "Computer Vision",
-          "count": 11
+          "count": 10
         },
         {
           "skill": "Speech / Audio",
-          "count": 8
-        },
-        {
-          "skill": "iOS / iPadOS",
-          "count": 8
+          "count": 7
         },
         {
           "skill": "Go",
           "count": 7
         },
         {
-          "skill": "macOS",
+          "skill": "iOS / iPadOS",
           "count": 7
         },
         {
-          "skill": "3D Graphics / Rendering",
+          "skill": "NLP",
+          "count": 6
+        },
+        {
+          "skill": "macOS",
           "count": 6
         }
       ],
       "seniority_breakdown": {
-        "Senior": 43,
-        "Mid": 92,
-        "Manager": 18,
+        "Mid": 91,
+        "Lead": 1,
+        "Senior": 39,
+        "Manager": 17,
         "Staff": 5,
         "Principal": 1
       }
     },
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 121,
-      "posting_count": 190,
+      "role_count": 116,
+      "posting_count": 181,
       "top_titles": [
         {
           "title": "SRAM Circuit Design Engineer",
@@ -132,19 +133,19 @@
       "top_skills": [
         {
           "skill": "SoC",
-          "count": 90
-        },
-        {
-          "skill": "RF / Wireless",
-          "count": 32
-        },
-        {
-          "skill": "RTL Design",
-          "count": 26
+          "count": 78
         },
         {
           "skill": "GPU Architecture",
           "count": 25
+        },
+        {
+          "skill": "RF / Wireless",
+          "count": 25
+        },
+        {
+          "skill": "RTL Design",
+          "count": 19
         },
         {
           "skill": "CPU Architecture",
@@ -172,23 +173,23 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 177,
+        "Mid": 170,
         "Manager": 10,
-        "Senior": 3
+        "Senior": 1
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 103,
-      "posting_count": 143,
+      "role_count": 108,
+      "posting_count": 147,
       "top_titles": [
         {
           "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
           "count": 11
         },
         {
-          "title": "Software Engineer - Frameworks - Video Applications",
-          "count": 6
+          "title": "Sr. Software Engineer, Shared Frameworks - Creator Studio",
+          "count": 5
         },
         {
           "title": "Staff Backend Software Engineer, Platform Engineering",
@@ -217,16 +218,16 @@
       ],
       "top_skills": [
         {
-          "skill": "macOS",
-          "count": 21
+          "skill": "iOS / iPadOS",
+          "count": 23
         },
         {
-          "skill": "iOS / iPadOS",
-          "count": 17
+          "skill": "macOS",
+          "count": 23
         },
         {
           "skill": "Swift",
-          "count": 15
+          "count": 13
         },
         {
           "skill": "SwiftUI",
@@ -234,15 +235,15 @@
         },
         {
           "skill": "RF / Wireless",
-          "count": 9
+          "count": 10
         },
         {
           "skill": "iCloud",
-          "count": 8
+          "count": 9
         },
         {
           "skill": "Distributed Systems",
-          "count": 7
+          "count": 8
         },
         {
           "skill": "watchOS",
@@ -258,16 +259,16 @@
         }
       ],
       "seniority_breakdown": {
-        "Senior": 37,
-        "Mid": 97,
+        "Mid": 91,
+        "Senior": 47,
         "Staff": 7,
         "Manager": 2
       }
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 85,
-      "posting_count": 105,
+      "role_count": 77,
+      "posting_count": 96,
       "top_titles": [
         {
           "title": "Merchandising Field Operations Program Manager",
@@ -282,10 +283,6 @@
           "count": 2
         },
         {
-          "title": "Engineering Program Manager - Camera & Depth",
-          "count": 2
-        },
-        {
           "title": "Product Manager, Finance Transformation:  Lease Accounting & Payments",
           "count": 2
         },
@@ -294,22 +291,26 @@
           "count": 2
         },
         {
-          "title": "Senior Product Manager, Forecast & Supply Automation and Analytics",
+          "title": "Product Manager - Auction",
           "count": 2
         },
         {
-          "title": "Technical Program Manager - Camera/Depth",
+          "title": "Senior Program Manager, WW Supply Demand Planning BPR",
+          "count": 2
+        },
+        {
+          "title": "Spaces Program Manager, Apple Services",
           "count": 2
         }
       ],
       "top_skills": [
         {
-          "skill": "Go",
+          "skill": "Combine",
           "count": 3
         },
         {
-          "skill": "Combine",
-          "count": 2
+          "skill": "Go",
+          "count": 3
         },
         {
           "skill": "iCloud",
@@ -325,14 +326,14 @@
         }
       ],
       "seniority_breakdown": {
-        "Manager": 90,
-        "Senior": 15
+        "Manager": 84,
+        "Senior": 12
       }
     },
     {
       "name": "QA / Test / SDET",
-      "role_count": 26,
-      "posting_count": 26,
+      "role_count": 25,
+      "posting_count": 25,
       "top_titles": [
         {
           "title": "Machine Translation Quality Engineer",
@@ -370,7 +371,7 @@
       "top_skills": [
         {
           "skill": "RF / Wireless",
-          "count": 6
+          "count": 5
         },
         {
           "skill": "iOS / iPadOS",
@@ -390,7 +391,7 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 24,
+        "Mid": 23,
         "Senior": 1,
         "Manager": 1
       }
