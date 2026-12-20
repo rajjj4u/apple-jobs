@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-19T14:56:11+00:00",
+  "scraped_at": "2026-12-20T15:10:23+00:00",
   "total_listings": 1200,
-  "tech_role_count": 670,
+  "tech_role_count": 671,
   "top_categories": [
     {
       "name": "ML / AI / Generative AI",
@@ -94,8 +94,8 @@
     },
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 116,
-      "posting_count": 181,
+      "role_count": 117,
+      "posting_count": 182,
       "top_titles": [
         {
           "title": "SRAM Circuit Design Engineer",
@@ -136,11 +136,11 @@
           "count": 78
         },
         {
-          "skill": "GPU Architecture",
-          "count": 25
+          "skill": "RF / Wireless",
+          "count": 26
         },
         {
-          "skill": "RF / Wireless",
+          "skill": "GPU Architecture",
           "count": 25
         },
         {
@@ -173,15 +173,15 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 170,
+        "Mid": 171,
         "Manager": 10,
         "Senior": 1
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 108,
-      "posting_count": 147,
+      "role_count": 107,
+      "posting_count": 146,
       "top_titles": [
         {
           "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
@@ -218,12 +218,12 @@
       ],
       "top_skills": [
         {
-          "skill": "iOS / iPadOS",
-          "count": 23
+          "skill": "macOS",
+          "count": 22
         },
         {
-          "skill": "macOS",
-          "count": 23
+          "skill": "iOS / iPadOS",
+          "count": 21
         },
         {
           "skill": "Swift",
@@ -243,7 +243,7 @@
         },
         {
           "skill": "Distributed Systems",
-          "count": 8
+          "count": 7
         },
         {
           "skill": "watchOS",
@@ -259,7 +259,7 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 91,
+        "Mid": 90,
         "Senior": 47,
         "Staff": 7,
         "Manager": 2
