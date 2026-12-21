@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-20T15:10:23+00:00",
+  "scraped_at": "2026-12-21T18:47:16+00:00",
   "total_listings": 1200,
-  "tech_role_count": 671,
+  "tech_role_count": 673,
   "top_categories": [
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 130,
-      "posting_count": 154,
+      "role_count": 133,
+      "posting_count": 157,
       "top_titles": [
         {
           "title": "WW Consulting Engineer \u2013 AI/ML",
@@ -55,12 +55,16 @@
           "count": 12
         },
         {
+          "skill": "AI & Data Platforms (AiDP)",
+          "count": 11
+        },
+        {
           "skill": "LLMs / Foundation Models",
           "count": 10
         },
         {
-          "skill": "AI & Data Platforms (AiDP)",
-          "count": 10
+          "skill": "NLP",
+          "count": 8
         },
         {
           "skill": "Speech / Audio",
@@ -75,27 +79,23 @@
           "count": 7
         },
         {
-          "skill": "NLP",
-          "count": 6
-        },
-        {
-          "skill": "macOS",
+          "skill": "3D Graphics / Rendering",
           "count": 6
         }
       ],
       "seniority_breakdown": {
+        "Staff": 6,
+        "Senior": 41,
         "Mid": 91,
         "Lead": 1,
-        "Senior": 39,
         "Manager": 17,
-        "Staff": 5,
         "Principal": 1
       }
     },
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 117,
-      "posting_count": 182,
+      "role_count": 116,
+      "posting_count": 181,
       "top_titles": [
         {
           "title": "SRAM Circuit Design Engineer",
@@ -173,15 +173,15 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 171,
+        "Mid": 170,
         "Manager": 10,
         "Senior": 1
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 107,
-      "posting_count": 146,
+      "role_count": 108,
+      "posting_count": 147,
       "top_titles": [
         {
           "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
@@ -218,12 +218,12 @@
       ],
       "top_skills": [
         {
-          "skill": "macOS",
+          "skill": "iOS / iPadOS",
           "count": 22
         },
         {
-          "skill": "iOS / iPadOS",
-          "count": 21
+          "skill": "macOS",
+          "count": 22
         },
         {
           "skill": "Swift",
@@ -243,7 +243,7 @@
         },
         {
           "skill": "Distributed Systems",
-          "count": 7
+          "count": 8
         },
         {
           "skill": "watchOS",
@@ -259,7 +259,7 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 90,
+        "Mid": 91,
         "Senior": 47,
         "Staff": 7,
         "Manager": 2
@@ -267,8 +267,8 @@
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 77,
-      "posting_count": 96,
+      "role_count": 75,
+      "posting_count": 94,
       "top_titles": [
         {
           "title": "Merchandising Field Operations Program Manager",
@@ -326,8 +326,8 @@
         }
       ],
       "seniority_breakdown": {
-        "Manager": 84,
-        "Senior": 12
+        "Manager": 83,
+        "Senior": 11
       }
     },
     {
@@ -451,12 +451,17 @@
       ]
     },
     {
-      "title": "AIML - Staff Machine Learning Engineer, Responsible AI and Safety",
+      "title": "Staff Machine Learning Engineer - Ads Relevance & Quality",
       "category": "ML / AI / Generative AI",
       "seniority": "Staff",
       "salary_band": "$200K \u2013 $380K",
-      "posting_count": 1,
-      "top_skills": [],
+      "posting_count": 2,
+      "top_skills": [
+        {
+          "skill": "NLP",
+          "count": 2
+        }
+      ],
       "sample_locations": [
         "Cupertino"
       ]
