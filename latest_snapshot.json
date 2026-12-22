@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-21T18:47:16+00:00",
+  "scraped_at": "2026-12-22T16:33:59+00:00",
   "total_listings": 1200,
-  "tech_role_count": 673,
+  "tech_role_count": 665,
   "top_categories": [
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 133,
-      "posting_count": 157,
+      "role_count": 134,
+      "posting_count": 159,
       "top_titles": [
         {
           "title": "WW Consulting Engineer \u2013 AI/ML",
@@ -19,6 +19,10 @@
         {
           "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
           "count": 3
+        },
+        {
+          "title": "Machine Learning Engineer - Sensing & Connectivity",
+          "count": 2
         },
         {
           "title": "AIML - Machine Learning Research",
@@ -35,10 +39,6 @@
         {
           "title": "Senior Machine Learning Engineer",
           "count": 2
-        },
-        {
-          "title": "Real-Time Computer Vision Architect",
-          "count": 2
         }
       ],
       "top_skills": [
@@ -47,24 +47,32 @@
           "count": 16
         },
         {
+          "skill": "visionOS",
+          "count": 13
+        },
+        {
           "skill": "Computer Vision",
           "count": 12
-        },
-        {
-          "skill": "visionOS",
-          "count": 12
-        },
-        {
-          "skill": "AI & Data Platforms (AiDP)",
-          "count": 11
         },
         {
           "skill": "LLMs / Foundation Models",
           "count": 10
         },
         {
-          "skill": "NLP",
+          "skill": "AI & Data Platforms (AiDP)",
+          "count": 10
+        },
+        {
+          "skill": "iOS / iPadOS",
           "count": 8
+        },
+        {
+          "skill": "macOS",
+          "count": 7
+        },
+        {
+          "skill": "NLP",
+          "count": 7
         },
         {
           "skill": "Speech / Audio",
@@ -73,29 +81,21 @@
         {
           "skill": "Go",
           "count": 7
-        },
-        {
-          "skill": "iOS / iPadOS",
-          "count": 7
-        },
-        {
-          "skill": "3D Graphics / Rendering",
-          "count": 6
         }
       ],
       "seniority_breakdown": {
-        "Staff": 6,
-        "Senior": 41,
-        "Mid": 91,
+        "Mid": 95,
+        "Principal": 2,
+        "Staff": 5,
+        "Senior": 39,
         "Lead": 1,
-        "Manager": 17,
-        "Principal": 1
+        "Manager": 17
       }
     },
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 116,
-      "posting_count": 181,
+      "role_count": 110,
+      "posting_count": 175,
       "top_titles": [
         {
           "title": "SRAM Circuit Design Engineer",
@@ -104,6 +104,10 @@
         {
           "title": "SoC Validation Engineer",
           "count": 8
+        },
+        {
+          "title": "Design Verification Engineer",
+          "count": 7
         },
         {
           "title": "SOC Design Verification Engineer",
@@ -118,10 +122,6 @@
           "count": 6
         },
         {
-          "title": "Design Verification Engineer",
-          "count": 6
-        },
-        {
           "title": "CAD Engineer, Static Timing Analysis and Silicon Optimization",
           "count": 6
         },
@@ -133,15 +133,15 @@
       "top_skills": [
         {
           "skill": "SoC",
-          "count": 78
+          "count": 76
         },
         {
           "skill": "RF / Wireless",
-          "count": 26
+          "count": 25
         },
         {
           "skill": "GPU Architecture",
-          "count": 25
+          "count": 19
         },
         {
           "skill": "RTL Design",
@@ -173,15 +173,15 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 170,
+        "Mid": 164,
         "Manager": 10,
         "Senior": 1
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 108,
-      "posting_count": 147,
+      "role_count": 104,
+      "posting_count": 143,
       "top_titles": [
         {
           "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
@@ -227,7 +227,7 @@
         },
         {
           "skill": "Swift",
-          "count": 13
+          "count": 12
         },
         {
           "skill": "SwiftUI",
@@ -254,21 +254,21 @@
           "count": 5
         },
         {
-          "skill": "CloudKit",
+          "skill": "Java",
           "count": 4
         }
       ],
       "seniority_breakdown": {
-        "Mid": 91,
-        "Senior": 47,
+        "Senior": 48,
+        "Mid": 86,
         "Staff": 7,
         "Manager": 2
       }
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 75,
-      "posting_count": 94,
+      "role_count": 79,
+      "posting_count": 98,
       "top_titles": [
         {
           "title": "Merchandising Field Operations Program Manager",
@@ -277,6 +277,10 @@
         {
           "title": "Program Manager, Places PMO",
           "count": 4
+        },
+        {
+          "title": "Technical Program Manager - iPad",
+          "count": 2
         },
         {
           "title": "Integrated Program Manager- Places PMO",
@@ -297,10 +301,6 @@
         {
           "title": "Senior Program Manager, WW Supply Demand Planning BPR",
           "count": 2
-        },
-        {
-          "title": "Spaces Program Manager, Apple Services",
-          "count": 2
         }
       ],
       "top_skills": [
@@ -311,6 +311,10 @@
         {
           "skill": "Go",
           "count": 3
+        },
+        {
+          "skill": "iOS / iPadOS",
+          "count": 2
         },
         {
           "skill": "iCloud",
@@ -326,7 +330,7 @@
         }
       ],
       "seniority_breakdown": {
-        "Manager": 83,
+        "Manager": 87,
         "Senior": 11
       }
     },
@@ -335,6 +339,10 @@
       "role_count": 25,
       "posting_count": 25,
       "top_titles": [
+        {
+          "title": "Video Apps Performance Test Engineer, Creativity Apps",
+          "count": 1
+        },
         {
           "title": "Machine Translation Quality Engineer",
           "count": 1
@@ -362,10 +370,6 @@
         {
           "title": "Embedded Runtimes Quality Engineer, Core OS",
           "count": 1
-        },
-        {
-          "title": "Software Development Engineer in Test",
-          "count": 1
         }
       ],
       "top_skills": [
@@ -375,11 +379,11 @@
         },
         {
           "skill": "iOS / iPadOS",
-          "count": 3
+          "count": 4
         },
         {
           "skill": "macOS",
-          "count": 2
+          "count": 3
         },
         {
           "skill": "watchOS",
@@ -398,6 +402,34 @@
     }
   ],
   "highest_paid_roles": [
+    {
+      "title": "Principal Applied Research Engineer/Scientist, Siri Labs",
+      "category": "ML / AI / Generative AI",
+      "seniority": "Principal",
+      "salary_band": "$200K \u2013 $400K+",
+      "posting_count": 1,
+      "top_skills": [
+        {
+          "skill": "iOS / iPadOS",
+          "count": 1
+        },
+        {
+          "skill": "macOS",
+          "count": 1
+        },
+        {
+          "skill": "visionOS",
+          "count": 1
+        },
+        {
+          "skill": "watchOS",
+          "count": 1
+        }
+      ],
+      "sample_locations": [
+        "Cupertino"
+      ]
+    },
     {
       "title": "Principal ML Engineer, Search & Knowledge Applications",
       "category": "ML / AI / Generative AI",
@@ -446,22 +478,6 @@
       "salary_band": "$200K \u2013 $380K",
       "posting_count": 2,
       "top_skills": [],
-      "sample_locations": [
-        "Cupertino"
-      ]
-    },
-    {
-      "title": "Staff Machine Learning Engineer - Ads Relevance & Quality",
-      "category": "ML / AI / Generative AI",
-      "seniority": "Staff",
-      "salary_band": "$200K \u2013 $380K",
-      "posting_count": 2,
-      "top_skills": [
-        {
-          "skill": "NLP",
-          "count": 2
-        }
-      ],
       "sample_locations": [
         "Cupertino"
       ]
