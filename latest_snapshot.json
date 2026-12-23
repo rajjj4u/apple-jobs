@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-22T16:33:59+00:00",
-  "total_listings": 1200,
-  "tech_role_count": 665,
+  "scraped_at": "2026-12-23T16:25:21+00:00",
+  "total_listings": 1180,
+  "tech_role_count": 646,
   "top_categories": [
     {
       "name": "ML / AI / Generative AI",
-      "role_count": 134,
-      "posting_count": 159,
+      "role_count": 127,
+      "posting_count": 153,
       "top_titles": [
         {
           "title": "WW Consulting Engineer \u2013 AI/ML",
@@ -19,6 +19,10 @@
         {
           "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
           "count": 3
+        },
+        {
+          "title": "WPC Apple Card Data Scientist",
+          "count": 2
         },
         {
           "title": "Machine Learning Engineer - Sensing & Connectivity",
@@ -35,67 +39,63 @@
         {
           "title": "AR/VR Software Engineer - Spatial System UI, Vision Products Software",
           "count": 2
-        },
-        {
-          "title": "Senior Machine Learning Engineer",
-          "count": 2
         }
       ],
       "top_skills": [
         {
           "skill": "Foundation Models / LLM Inference",
-          "count": 16
-        },
-        {
-          "skill": "visionOS",
           "count": 13
         },
         {
-          "skill": "Computer Vision",
+          "skill": "visionOS",
           "count": 12
         },
         {
-          "skill": "LLMs / Foundation Models",
-          "count": 10
+          "skill": "Computer Vision",
+          "count": 11
         },
         {
           "skill": "AI & Data Platforms (AiDP)",
-          "count": 10
+          "count": 11
         },
         {
-          "skill": "iOS / iPadOS",
-          "count": 8
-        },
-        {
-          "skill": "macOS",
-          "count": 7
-        },
-        {
-          "skill": "NLP",
-          "count": 7
-        },
-        {
-          "skill": "Speech / Audio",
-          "count": 7
+          "skill": "LLMs / Foundation Models",
+          "count": 9
         },
         {
           "skill": "Go",
           "count": 7
+        },
+        {
+          "skill": "iOS / iPadOS",
+          "count": 7
+        },
+        {
+          "skill": "3D Graphics / Rendering",
+          "count": 6
+        },
+        {
+          "skill": "Speech / Audio",
+          "count": 6
+        },
+        {
+          "skill": "macOS",
+          "count": 6
         }
       ],
       "seniority_breakdown": {
-        "Mid": 95,
-        "Principal": 2,
-        "Staff": 5,
-        "Senior": 39,
-        "Lead": 1,
-        "Manager": 17
+        "Mid": 92,
+        "Senior": 37,
+        "Lead": 2,
+        "Manager": 17,
+        "Staff": 4,
+        "Principal": 1
       }
     },
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 110,
-      "posting_count": 175,
+      "role_count": 105,
+      "posting_count": 166,
       "top_titles": [
         {
           "title": "SRAM Circuit Design Engineer",
@@ -133,11 +133,11 @@
       "top_skills": [
         {
           "skill": "SoC",
-          "count": 76
+          "count": 74
         },
         {
           "skill": "RF / Wireless",
-          "count": 25
+          "count": 21
         },
         {
           "skill": "GPU Architecture",
@@ -173,15 +173,15 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 164,
+        "Mid": 155,
         "Manager": 10,
         "Senior": 1
       }
     },
     {
       "name": "Software Engineering (iOS/macOS/Services/Core OS)",
-      "role_count": 104,
-      "posting_count": 143,
+      "role_count": 98,
+      "posting_count": 137,
       "top_titles": [
         {
           "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
@@ -218,16 +218,16 @@
       ],
       "top_skills": [
         {
+          "skill": "macOS",
+          "count": 23
+        },
+        {
           "skill": "iOS / iPadOS",
           "count": 22
         },
         {
-          "skill": "macOS",
-          "count": 22
-        },
-        {
           "skill": "Swift",
-          "count": 12
+          "count": 11
         },
         {
           "skill": "SwiftUI",
@@ -238,20 +238,20 @@
           "count": 10
         },
         {
-          "skill": "iCloud",
-          "count": 9
-        },
-        {
           "skill": "Distributed Systems",
           "count": 8
         },
         {
-          "skill": "watchOS",
-          "count": 6
+          "skill": "iCloud",
+          "count": 8
         },
         {
           "skill": "visionOS",
-          "count": 5
+          "count": 6
+        },
+        {
+          "skill": "watchOS",
+          "count": 6
         },
         {
           "skill": "Java",
@@ -259,16 +259,16 @@
         }
       ],
       "seniority_breakdown": {
-        "Senior": 48,
-        "Mid": 86,
+        "Mid": 81,
+        "Senior": 47,
         "Staff": 7,
         "Manager": 2
       }
     },
     {
       "name": "Product / Program Management (Technical)",
-      "role_count": 79,
-      "posting_count": 98,
+      "role_count": 78,
+      "posting_count": 97,
       "top_titles": [
         {
           "title": "Merchandising Field Operations Program Manager",
@@ -321,26 +321,30 @@
           "count": 2
         },
         {
-          "skill": "Spark",
-          "count": 2
-        },
-        {
           "skill": "RF / Wireless",
           "count": 2
         }
       ],
       "seniority_breakdown": {
-        "Manager": 87,
+        "Manager": 86,
         "Senior": 11
       }
     },
     {
       "name": "QA / Test / SDET",
-      "role_count": 25,
-      "posting_count": 25,
+      "role_count": 27,
+      "posting_count": 27,
       "top_titles": [
         {
-          "title": "Video Apps Performance Test Engineer, Creativity Apps",
+          "title": "Software Development Engineer in Test",
+          "count": 2
+        },
+        {
+          "title": "Job Title Software Development Engineer in Test - Charging & Inductive Power",
+          "count": 1
+        },
+        {
+          "title": "Software Development Engineer in Test - Energy Technologies",
           "count": 1
         },
         {
@@ -362,14 +366,6 @@
         {
           "title": "Manufacturing Quality Engineer (MQE) - Watch",
           "count": 1
-        },
-        {
-          "title": "SDET Wi-Fi Engineering - Wireless Technologies & Ecosystems",
-          "count": 1
-        },
-        {
-          "title": "Embedded Runtimes Quality Engineer, Core OS",
-          "count": 1
         }
       ],
       "top_skills": [
@@ -379,11 +375,11 @@
         },
         {
           "skill": "iOS / iPadOS",
-          "count": 4
+          "count": 3
         },
         {
           "skill": "macOS",
-          "count": 3
+          "count": 2
         },
         {
           "skill": "watchOS",
@@ -395,41 +391,13 @@
         }
       ],
       "seniority_breakdown": {
-        "Mid": 23,
+        "Mid": 25,
         "Senior": 1,
         "Manager": 1
       }
     }
   ],
   "highest_paid_roles": [
-    {
-      "title": "Principal Applied Research Engineer/Scientist, Siri Labs",
-      "category": "ML / AI / Generative AI",
-      "seniority": "Principal",
-      "salary_band": "$200K \u2013 $400K+",
-      "posting_count": 1,
-      "top_skills": [
-        {
-          "skill": "iOS / iPadOS",
-          "count": 1
-        },
-        {
-          "skill": "macOS",
-          "count": 1
-        },
-        {
-          "skill": "visionOS",
-          "count": 1
-        },
-        {
-          "skill": "watchOS",
-          "count": 1
-        }
-      ],
-      "sample_locations": [
-        "Cupertino"
-      ]
-    },
     {
       "title": "Principal ML Engineer, Search & Knowledge Applications",
       "category": "ML / AI / Generative AI",
@@ -477,6 +445,17 @@
       "seniority": "Staff",
       "salary_band": "$200K \u2013 $380K",
       "posting_count": 2,
+      "top_skills": [],
+      "sample_locations": [
+        "Cupertino"
+      ]
+    },
+    {
+      "title": "AIML - Staff Machine Learning Engineer, Responsible AI and Safety",
+      "category": "ML / AI / Generative AI",
+      "seniority": "Staff",
+      "salary_band": "$200K \u2013 $380K",
+      "posting_count": 1,
       "top_skills": [],
       "sample_locations": [
         "Cupertino"
