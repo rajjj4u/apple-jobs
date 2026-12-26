@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-25T16:22:39+00:00",
+  "scraped_at": "2026-12-26T15:37:16+00:00",
   "total_listings": 1200,
-  "tech_role_count": 652,
+  "tech_role_count": 654,
   "top_categories": [
     {
       "name": "ML / AI / Generative AI",
       "role_count": 131,
-      "posting_count": 156,
+      "posting_count": 157,
       "top_titles": [
         {
           "title": "WW Consulting Engineer \u2013 AI/ML",
@@ -51,11 +51,11 @@
           "count": 12
         },
         {
-          "skill": "AI & Data Platforms (AiDP)",
-          "count": 11
+          "skill": "visionOS",
+          "count": 12
         },
         {
-          "skill": "visionOS",
+          "skill": "AI & Data Platforms (AiDP)",
           "count": 11
         },
         {
@@ -85,7 +85,7 @@
       ],
       "seniority_breakdown": {
         "Senior": 39,
-        "Mid": 93,
+        "Mid": 94,
         "Lead": 2,
         "Staff": 4,
         "Manager": 17,
@@ -94,8 +94,8 @@
     },
     {
       "name": "Apple Silicon / Hardware Engineering",
-      "role_count": 100,
-      "posting_count": 160,
+      "role_count": 101,
+      "posting_count": 161,
       "top_titles": [
         {
           "title": "SRAM Circuit Design Engineer",
@@ -174,7 +174,7 @@
       ],
       "seniority_breakdown": {
         "Mid": 150,
-        "Manager": 9,
+        "Manager": 10,
         "Senior": 1
       }
     },
